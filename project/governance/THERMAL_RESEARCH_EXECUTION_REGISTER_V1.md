@@ -5,7 +5,15 @@ Governing: project/PHYSICS_MATHEMATICS_FIRST_HYPOTHESIS_TESTING_SCOPE_DIRECTIVE_
 ## Authority reconciliation
 The project/AUTONOMOUS_EXECUTION_STATUS.md last-synchronized September 20 continues to record an older Austin/flood/seven-objective queue. Preserve it as history. It is NOT the active autonomous research execution queue for the newer frozen three-objective thermal project. This register does not mutate that file or claim its old test gates passed for thermal work.
 
-## Active tasks and honest status
+## Active execution checkpoint — 8 December 2026
+
+**Current activity: systematic scoping review and evidence synthesis only.** The [December governing scope](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/blob/3e92e34bbb830c8fff950bb0e9c3998526b2d1f7/docs/research/cee599/2026-12-01_SYSTEMATIC_SCOPING_REVIEW_GOVERNING_SCOPE.md) controls the review. The October engineering task statuses and queue below remain historical planning records; they do not authorize new model runs or prove current eligibility. Current review gates and the engineering G0–G8 gates below are different schemes.
+
+The intended 200-report membership remains unresolved against the historical 171-report queue. Do not restart screening, create another master, authorize new intensive reading or release scientific HOLD gates. Review findings must be mapped to SO1–SO3 without altering the approved component roster or full system boundaries.
+
+Priority: reuse previously charted original-source evidence for charger thermal derating, charger cooling, battery acceptance and charging/cooling coordination. The [component matrix](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/blob/3e92e34bbb830c8fff950bb0e9c3998526b2d1f7/docs/research/CEE599_NINE_PAPER_EIGHT_COMPONENT_INTERFACE_MATRIX_2026-11-20.md) and [prior-art test](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/blob/3e92e34bbb830c8fff950bb0e9c3998526b2d1f7/docs/research/CEE599_GAP_01_03_ADVERSARIAL_PRIOR_ART_TEST_2026-11-20.md) retain original source anchors and evidence ceilings. Do not treat measured component response as measured intersystem causality. Exact equipment-specific laws, synchronized bidirectional validation and final model admission remain open.
+
+## October engineering tasks and recorded status
 | ID | Objective | Component/interface | Gate | State | Evidence/next required condition |
 | --- | --- | --- | --- | --- | --- |
 | E0 | SO1 | Eight roster | G0 | PASS | Approved October 10 selection document, presentation IDs intact |
@@ -22,7 +30,7 @@ The project/AUTONOMOUS_EXECUTION_STATUS.md last-synchronized September 20 contin
 
 States in this initial register may be PARTIAL/CANDIDATE for investigation tracking; these never count as gate PASS. Formal gate verdict vocabulary is PASS, FAIL, BLOCKED, NOT_TESTED, NOT_APPLICABLE.
 
-## Queue
+## Historical engineering queue — deferred during review
 1. Verify primary sources and applicability for selected eight components; inventory available measurements.
 2. Qualify actual I1 AC input topology, protective P3 law, I2 source/receiver measurement and temperature forcing.
 3. Preregister falsifiable I2 and I3 tests and competing electrical-only controls.
