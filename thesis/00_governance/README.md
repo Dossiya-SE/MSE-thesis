@@ -1,7 +1,9 @@
 # Thesis Governance and Control Plane
 
-**Canonical thesis title:** **Physics-Based Mathematical Engineering of Power–Transportation Interdependencies for Resilience**  
-**Title authority:** `../../project/CANONICAL_THESIS_TITLE_V1.md`
+> **8 December 2026 — active review precedence:** [Current thesis authority](../../project/CURRENT_THESIS_AUTHORITY_INDEX_V1.md), [Chapter 2](../../thesis/02_literature_theory/README.md) and [execution register](../../project/governance/THERMAL_RESEARCH_EXECUTION_REGISTER_V1.md) govern. GO/SO1–SO3 and the approved eight-component roster remain unchanged. Final thesis questions and hypotheses remain open. Historical seven-objective records are not active requirements. Current work is literature review only; no new modeling or gate release.
+
+**Canonical thesis title:** **Engineering of Power–Electrified Transportation Interdependencies for Resilience**  
+**Title authority:** `../../project/CANONICAL_THESIS_TITLE_V3.md`
 
 This folder converts the ASU MSE thesis into a traceable scientific system rather than a loose writing project.
 
