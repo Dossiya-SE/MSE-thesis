@@ -1,6 +1,8 @@
 # Deeper Research and Reading Queue — Chapter 2 v1.0
 
-**Status:** OPEN / REQUIRES FURTHER RESEARCH  
+> **8 December 2026 — historical evidence precedence:** The original register below is preserved as provenance for its declared scientific scope and date. It does not control active thermal review eligibility, research questions, hypotheses, experimental execution or scientific admission. For current work, use [current authority index](../../project/CURRENT_THESIS_AUTHORITY_INDEX_V1.md), [Chapter 2](../02_literature_theory/README.md) and [review execution register](../../project/governance/THERMAL_RESEARCH_EXECUTION_REGISTER_V1.md). Reuse only scope-compatible, source-qualified evidence; do not repeat historical investigations or promote historical status labels to current findings.
+
+**Status:** HISTORICAL — original entries preserved; not the active thermal-review authority.
 **Date:** 2026-09-18  
 **Purpose:** preserve literature issues that are promising but not yet rigorous enough for unrestricted Chapter-2 use.
 
