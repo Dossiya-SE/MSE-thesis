@@ -1,7 +1,7 @@
 # AI Research Instructions — Active Thesis Entry Point
 
 ## Dossiya reality-first reasoning and 40-to-8 screening (2026-10-10) — required for thesis agents
-For every research, architecture, component selection, physics modeling, evidence extraction, algorithm, or thesis communication task, load `project/DOSSIYA_REALITY_FIRST_40_TO_8_COMPONENT_SELECTION_PROTOCOL_V1.md` after the current authority index and evidence/non-invention standard. Begin with bounded real equipment, physical function, extreme-heat exposure, measured states, actual AC/control interfaces and electricity/mobility services. Question mechanisms and alternatives before equations or component selection. The target 40→4P+4T_e is a PROPOSED gate-based selection, not an admitted eight-component result; reconcile the candidate registers, run G0–G5 noncompensatory gates, and refuse arbitrary padding to four. Use the user's direct, questioning, economical research voice without reproducing grammar mistakes. Do not modify frozen GO/SO1–SO3, Conceptual V5, Mathematical V3 or provisional V6.
+For every research, architecture, component selection, physics modeling, evidence extraction, algorithm, or thesis communication task, load `project/DOSSIYA_REALITY_FIRST_40_TO_8_COMPONENT_SELECTION_PROTOCOL_V1.md` after the current authority index and evidence/non-invention standard. Begin with bounded real equipment, physical function, extreme-heat exposure, measured states, actual AC/control interfaces and electricity/mobility services. Question mechanisms and alternatives before equations or component selection. The October 10 [approved working eight-component roster](project/thermal_sos_functional_architecture/SELECTED_EIGHT_COMPONENTS_WORKING_RESEARCH_BASELINE_V1.md) supersedes the earlier proposed selection for the investigation roster only; equipment-specific admission and validation remain open. Do not rerun component selection or the historical engineering gates during the current review-only phase. Use the user's direct, questioning, economical research voice without reproducing grammar mistakes. Do not modify frozen GO/SO1–SO3, Conceptual V5, Mathematical V3 or provisional V6.
 
 
 ## Automatic comparison of multiple uploaded thesis versions (2026-10-09)
@@ -24,6 +24,10 @@ and must load the evidence/non-invention authority before generating scientific 
 ```text
 project/CANONICAL_EVIDENCE_NON_INVENTION_STANDARD_V1.md
 ```
+
+## Current execution
+
+Apply the 8 December problem-led mathematics directive and review-only execution checkpoint in `project/CURRENT_THESIS_AUTHORITY_INDEX_V1.md`. Do not reactivate historical models, initiate new learning experiments, or revise frozen objectives while conducting the literature review.
 
 ## Mandatory scientific behavior
 

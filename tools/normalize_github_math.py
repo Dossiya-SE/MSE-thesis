@@ -125,9 +125,25 @@ def main() -> int:
     )
     args = parser.parse_args()
 
+    # Reject invalid UTF-8 explicitly and report exact paths before any writes.
+    # Do not silently skip, replace, or guess the encoding of scientific sources.
+    paths = markdown_files()
+    originals: dict[Path, str] = {}
+    invalid = []
+    for path in paths:
+        try:
+            originals[path] = path.read_text(encoding="utf-8")
+        except UnicodeDecodeError as exc:
+            invalid.append((path, exc))
+    if invalid:
+        for path, exc in invalid:
+            print(f"FAIL: {path.relative_to(ROOT)}: invalid UTF-8 at byte {exc.start}: {exc.reason}")
+        print(f"FAIL: {len(invalid)} Markdown file(s) require encoding reconciliation; no files written")
+        return 1
+
     changed: list[tuple[Path, int]] = []
-    for path in markdown_files():
-        original = path.read_text(encoding="utf-8")
+    for path in paths:
+        original = originals[path]
         normalized, count = normalize_text(original)
         if normalized != original:
             changed.append((path, count))

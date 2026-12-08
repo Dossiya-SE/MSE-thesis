@@ -1,31 +1,26 @@
 # Chapter 7 — Conclusions and Future Work
 
-**Canonical thesis title:** **Physics-Based Mathematical Engineering of Power–Transportation Interdependencies for Resilience**  
-**Title authority:** `../../project/CANONICAL_THESIS_TITLE_V1.md`
+**Canonical thesis title:** **Engineering of Power–Electrified Transportation Interdependencies for Resilience**  
+**Title authority:** `../../project/CANONICAL_THESIS_TITLE_V3.md`
 
-**RQ–SO–H authority:** `../../project/CANONICAL_RQ_SO_HYPOTHESES_V3.md`  
+**Objective authority:** `../../project/CANONICAL_THERMAL_INTERDEPENDENCY_RESEARCH_OBJECTIVES_V1.md`; final thesis RQ/H remain OPEN.  
 **Writing/inference authority:** `../00_governance/SCIENTIFIC_WRITING_AND_INFERENCE_STANDARD_V1.md`
 
 ## Purpose
 
-Close RQ0, RQ1–RQ7 and H1–H5 with conclusions no stronger than the supporting evidence, experiment, uncertainty analysis and validation domain permit.
+Answer the frozen General Objective and SO1–SO3 with conclusions no stronger than qualified evidence, uncertainty and validation permit. Final thesis research questions and hypotheses may be closed only after approval of their wording. Review RQ1–RQ5 are not a replacement thesis-question authority. Current conclusion remains HOLD.
 
-## Required sections
+## Required sections — downstream HOLD
 
-1. answer to RQ0;
-2. answers to RQ1–RQ7;
-3. H1–H5 outcomes;
-4. theoretical contribution;
-5. methodological contribution;
-6. computational/modeling contribution;
-7. sustainable-engineering contribution;
-8. practical engineering contribution;
-9. limits of generalization;
-10. unresolved remainder and future work.
+1. Supported conclusions by General Objective and SO1–SO3.
+2. Final approved research-question/hypothesis answers, when available.
+3. Qualified theoretical, methodological, computational and practical engineering contributions.
+4. Bounded sustainable-engineering consequences.
+5. Validity boundaries, unresolved remainder and future work.
 
 ## RQ closure matrix
 
-Every numbered research question must close through:
+Every approved question or objective must trace through:
 
 ```math
 \boxed{
@@ -41,7 +36,7 @@ RQ_i
 }
 ```
 
-RQ1/RQ2 may close through qualified representation/mechanism evidence plus downstream consistency tests; RQ3–RQ7 also report their corresponding H1–H5 outcomes.
+The September RQ0/RQ1–RQ7/H1–H5 closure architecture is historical, not an active mandatory closure requirement. Do not invent replacement thesis questions.
 
 ## Closure rule
 
@@ -71,4 +66,4 @@ Future work must arise from a concrete limitation, unresolved uncertainty, untes
 
 ## Exit gate
 
-See `../00_governance/THESIS_COMPLETION_GATES.md`. Chapter 7 is complete only when every RQ and hypothesis status is explicitly closed and no conclusion exceeds the registered scientific support.
+See `../00_governance/THESIS_COMPLETION_GATES.md`. Chapter 7 is complete only when GO/SO1–SO3 and any subsequently approved RQ/H are explicitly addressed with appropriate evidence and unresolved limitations; no conclusion exceeds support.

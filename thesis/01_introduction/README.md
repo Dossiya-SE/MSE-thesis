@@ -1,6 +1,6 @@
 # Chapter 1 — Introduction
 
-**Thesis title:** **Physics-Based Mathematical Engineering of Power–Transportation Interdependencies for Resilience**
+**Thesis title:** **Engineering of Power–Electrified Transportation Interdependencies for Resilience**
 
 **Current active scope:** thermal interdependencies only between the Power System and Electrified Transportation System, with consequences analyzed through physical state and time.
 
@@ -18,6 +18,12 @@
 - `../../project/MATHEMATICAL_FRAMEWORK_SPEC_V3_THERMAL_SUSTAINABILITY.md`
 
 The September 2026 Chapter-I snapshots, V4 RQ/SO/H files, and Chapter-I v3 content contract are retained for provenance only and do not control the active manuscript where they conflict with the thermal-only scope.
+
+## Current execution checkpoint — 8 December 2026
+
+Active work is the existing systematic scoping review and evidence synthesis only. Preserve the approved eight-component investigation roster, official title, frozen General Objective and SO1–SO3, Conceptual V5, Mathematical V3, physical boundaries, state-time, service resilience and two-pathway sustainability definitions. Final narrowed thesis research questions and hypotheses remain OPEN; review RQ1–RQ5 are not an amendment to them. Do not restart screening, component selection or historical seven-objective research. No new modeling, experiments, estimation, data acquisition or gate release without authorization.
+
+Update gap and context only through qualified Chapter 2 synthesis; no new objectives or hypotheses. Title authority: `../../project/CANONICAL_THESIS_TITLE_V3.md`.
 
 ## Required sections
 

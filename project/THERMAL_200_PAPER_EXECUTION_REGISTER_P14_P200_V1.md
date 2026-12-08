@@ -324,3 +324,18 @@
 ## High-rigor conclusion
 
 **77 DOI-linked candidates are NOT 77 fully reviewed papers.** 110 paper records remain unidentified. P14 has experimentally reported comparison errors but not independently established true-global-HST observability, and no validated state-to-capability law. Exact model parameters, thermal limits, EV case and electricity/mobility services remain OPEN. Continue paper-by-paper full-text evidence audits and prioritize decision-relevant sources, rather than assuming the numerical corpus target establishes scientific quality.
+
+## December 8 identity reconciliation — exact DOI overlay
+
+Historical October table and slot statuses above remain unchanged. Parsed 187 P014–P200 slots: 77 distinct DOI-linked candidates and 110 unfilled. Compared by trimmed, case-insensitive DOI with DOI URL prefix removed against the existing Selection A (200 rows, 193 distinct DOI-form identifiers), C-P (200, 195), C-PLAN (200, 195), and historical F queue (171, 166). Non-DOI identifiers and aliases require separate identity checks. The December archive and accounting remain governed by [consolidated thesis audit, §§78–83](https://docs.google.com/document/d/1i2jCzpgZHJNZwjy1ajugNLX9KO0UlkGI6jhfDgF2CyU/edit) §78.1, not the October slot count.
+
+| Slot | Normalized DOI | A | C-P | C-PLAN | Historical queue | Existing charge |
+|---|---|---|---|---|---|---|
+| P031 | 10.1109/tsg.2011.2163650 | — | C-P117 | — | — | Not established |
+| P032 | 10.1109/tsg.2012.2217385 | 42 | C-P021 | C-PLAN-040 | F012 | DOCUMENTED |
+| P033 | 10.1109/tsg.2014.2365452 | — | C-P048 | C-PLAN-041 | F013 | DOCUMENTED |
+| P041 | 10.1016/j.ecmx.2026.101960 | 189 | C-P032 | C-PLAN-003 | F031 | DOCUMENTED |
+| P132 | 10.3390/en4081178 | — | C-P052 | C-PLAN-051 | F083 | DOCUMENTED |
+| P134 | 10.1007/s41104-025-00157-7 | — | C-P061 | C-PLAN-053 | F079 | RESERVED |
+
+Match totals A=2, C-P=6, C-PLAN=5, F=5; union=6, unmatched=71. No ambiguous multiple matches for these six within each register. Match establishes report-identifier correspondence only, not study identity, full-text qualification or eligibility. All five linked F records remain pending source-level qualification; reuse the already documented evidence, preserve the reservation, do not treat C-P117 as a new reading authorization. The 71 unmatched records require identity/alias/family reconciliation against authorized records; no automatic exclusion, new search or 71 new reading assignments. Do not fill the historical 110 slots. The intended final 200 membership remains unresolved; no changes to the 171 queue, 1,821 EIDs, 52 charges, 20 reservations or G4–G7. Source provenance: prior comparison of four existing Drive CSV registers, December 8 (not a new master).

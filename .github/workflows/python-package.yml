@@ -29,12 +29,24 @@ jobs:
         python -m pip install --upgrade pip
         python -m pip install flake8 pytest
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+        python -m pip install -r evidence/H1/09_row_level_v1/requirements.txt
+        python -m pip install 'numpy>=1.24'
     - name: Lint with flake8
       run: |
         # stop the build if there are Python syntax errors or undefined names
         flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
         # exit-zero treats all errors as warnings. The GitHub editor is 127 chars wide
         flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
-    - name: Test with pytest
+    - name: Test repository and row-level evidence
       run: |
-        pytest
+        python -m pytest --ignore=models/H1/M0/tests --ignore=models/H1/M1/tests
+    - name: Test retained M0 package in isolated import process
+      if: ${{ !cancelled() }}
+      env:
+        PYTHONPATH: ${{ github.workspace }}/models/H1/M0/src
+      run: python -m pytest models/H1/M0/tests
+    - name: Test retained M1 package in isolated import process
+      if: ${{ !cancelled() }}
+      env:
+        PYTHONPATH: ${{ github.workspace }}/models/H1/M1/src
+      run: python -m pytest models/H1/M1/tests

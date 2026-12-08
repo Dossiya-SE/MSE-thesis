@@ -1,9 +1,26 @@
 # Thesis Completion Gates
 
-**Status:** CURRENT / SYNCHRONIZED WITH FRAMEWORK v2, RESEARCH QUESTIONS v4, RQ–SO–H v4, CHAPTER-I v3  
+**Status:** ACTIVE December thermal-review gate overlay; September gate records preserved below for historical provenance  
 **Writing/inference authority:** `SCIENTIFIC_WRITING_AND_INFERENCE_STANDARD_V1.md`
 
 **Purpose:** define scientific completion independently of page count or visual polish.
+
+## Current execution checkpoint — 8 December 2026
+
+Active work is the existing systematic scoping review and evidence synthesis only. Preserve the approved eight-component investigation roster, official title, frozen General Objective and SO1–SO3, Conceptual V5, Mathematical V3, physical boundaries, state-time, service resilience and two-pathway sustainability definitions. Final narrowed thesis research questions and hypotheses remain OPEN; review RQ1–RQ5 are not an amendment to them. Do not restart screening, component selection or historical seven-objective research. No new modeling, experiments, estimation, data acquisition or gate release without authorization.
+
+| Section | Current status | Required evidence before completion |
+|---|---|---|
+| Preliminary matter | OPEN | Exact title V3, final evidence-supported abstract and institutional format check |
+| Ch1 | OPEN | Frozen objectives, thermal scope and defensible gap; final thesis RQ/H wording remains open |
+| Ch2 | ACTIVE | Existing corpus reconciliation, source qualification, contrary evidence, prior-art synthesis and citations |
+| Ch3 | HOLD | Canonical V5/V3 preserved, actual equation/state/parameter/constraint necessity and provenance |
+| Ch4 | HOLD | Authorized model work, qualified data, comparator, validation and uncertainty plan |
+| Ch5–7 | HOLD | Traceable qualified results, uncertainty, validity boundaries and SO1–SO3 closure, final RQ/H only when approved |
+
+Historical September framework, Chapter-I and H1–H5 gate passes below are NOT active thermal completion or authorization. General evidence/validity rules remain applicable; incompatible legacy RQ/SO/H-specific clauses are historical only. Review gates G4–G7 and seven physical requirements remain open/HOLD. No final novelty, model-admission, coupled validation or defense-readiness claim. [consolidated thesis audit, §§78–83](https://docs.google.com/document/d/1i2jCzpgZHJNZwjy1ajugNLX9KO0UlkGI6jhfDgF2CyU/edit).
+
+## Historical gate specifications and reusable general checks
 
 ## General section gate
 

@@ -1,12 +1,26 @@
 # Chapter 3 — Conceptual and Mathematical Framework
 
-**Thesis title:** **Physics-Based Mathematical Engineering of Power–Transportation Interdependencies for Resilience**  
+**Thesis title:** **Engineering of Power–Electrified Transportation Interdependencies for Resilience**  
 **Current-scope authority:** [`../../project/CANONICAL_EXTREME_HEAT_THERMAL_INTERDEPENDENCY_STATE_TIME_SCOPE_AMENDMENT_V4.md`](../../project/CANONICAL_EXTREME_HEAT_THERMAL_INTERDEPENDENCY_STATE_TIME_SCOPE_AMENDMENT_V4.md)  
 **State-time definition authority:** [`../../project/CANONICAL_STATE_TIME_DEFINITIONS_V1.md`](../../project/CANONICAL_STATE_TIME_DEFINITIONS_V1.md)  
 **Conceptual framework:** [`../../project/CONCEPTUAL_FRAMEWORK_SPEC_V5_THERMAL_SUSTAINABILITY.md`](../../project/CONCEPTUAL_FRAMEWORK_SPEC_V5_THERMAL_SUSTAINABILITY.md)  
 **Mathematical framework:** [`../../project/MATHEMATICAL_FRAMEWORK_SPEC_V3_THERMAL_SUSTAINABILITY.md`](../../project/MATHEMATICAL_FRAMEWORK_SPEC_V3_THERMAL_SUSTAINABILITY.md)  
 **Status:** CURRENT ACTIVE FRAMEWORK  
 **Date:** 2026-10-08
+
+## December 8 mathematical foundations — reference use only
+
+[five-foundation crosswalk](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/commit/ee681d85efedbd4748403132ad00cf40a5457a18) and [consolidated thesis audit, §§78–83](https://docs.google.com/document/d/1i2jCzpgZHJNZwjy1ajugNLX9KO0UlkGI6jhfDgF2CyU/edit) §83 qualify five retained supplementary mathematical references. Nine other references remain archived; none is automatically admitted to the formal review. No complete source algorithm is established necessary.
+
+| Foundation | Existing thesis purpose | Boundary |
+|---|---|---|
+| Inverse problems (S1) | Identify necessary thermal parameters | Effective relaxation time alone does not identify separate physical resistance and capacity; use only qualified observations and assumptions. |
+| Identifiability (S2) | Distinguish observable parameter groups and active restrictions | Existing candidate charger balance depends on loss-fraction/capacity and rejection/capacity ratios; common positive scaling is structurally indistinguishable when admissible. Positivity is not identification. |
+| Stability (A1) | Check necessary time integration | Existing fitted scalar recurrence contracts initial differences under identical forcing, coefficients and residual realization; not global coupled stability. |
+| Accuracy (A2) | Estimate restriction timing and service error | Conditional event-time bound requires uniform temperature error, transversal crossing, continuity and bracketing; RMSE is not a uniform bound. |
+| Interface conservation (A3) | Consistent signed power/energy exchange | Shared flux cancellation applies only to justified physical exchanges; measured electrical connection does not establish direct heat transfer. |
+
+Use independently established principles only under their applicable assumptions. Do not adopt atmospheric inversion, pCN, HPS, spectral-element or wave-DG algorithms merely because available. Unresolved source theorem/version issues preserved, not required for unnecessary methods. No new model or validation result; R14/R16/R19/R20 remain HOLD.
 
 ## Purpose
 
