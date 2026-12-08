@@ -20,6 +20,10 @@ Use the [existing component/interface matrix](https://github.com/Dossiya-SE/infr
 
 Synthesis order: physical evidence and direction (SO1), qualified mathematical requirements (SO2), service consequences and recovery (SO3). Preserve measured/model-derived/simulated distinctions, rival evidence and existing accounting. R07/R10/R14/R16/R19/R20/R21 remain HOLD. No corpus-wide absence claim or final gap certification. Current chapter is ACTIVE, not complete.
 
+## Available full-text evidence — 9 December 2026
+
+The [existing execution-register reuse overlay](../../project/THERMAL_200_PAPER_EXECUTION_REGISTER_P14_P200_V1.md#december-9-evidence-reuse--approved-171-available-61-appraised-30) links 61 available PDFs to the historical approved 171 and all 30 structured appraisals (374 recorded pages) to those available reports. Linkage uses recorded identifiers/filenames/title metadata, not fresh PDF identity certification. 47 of 61 are documented, two reserved, two proposed new slots and ten not linked to C-PLAN. Preserve 14 accounting exceptions, nine historical identity warnings, existing annotations and all scientific qualifications. Reuse F031/F034/F080/F083 with their source anchors and limitations. Intended 200 membership remains unresolved; G4/G5 evidence qualification continues from existing work, not new intensive reading, screening or modeling. No scientific gate release.
+
 ## Comparative synthesis — existing evidence, 8 December 2026
 
 This is a working synthesis of prior charting, not a fresh original-paper appraisal or final review decision. Use the existing eight-component dossier, prior-art test and consolidated audit §§78–83 as the provenance authorities.

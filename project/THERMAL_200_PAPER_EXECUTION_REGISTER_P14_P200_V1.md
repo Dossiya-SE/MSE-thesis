@@ -339,3 +339,99 @@ Historical October table and slot statuses above remain unchanged. Parsed 187 P0
 | P134 | 10.1007/s41104-025-00157-7 | — | C-P061 | C-PLAN-053 | F079 | RESERVED |
 
 Match totals A=2, C-P=6, C-PLAN=5, F=5; union=6, unmatched=71. No ambiguous multiple matches for these six within each register. Match establishes report-identifier correspondence only, not study identity, full-text qualification or eligibility. All five linked F records remain pending source-level qualification; reuse the already documented evidence, preserve the reservation, do not treat C-P117 as a new reading authorization. The 71 unmatched records require identity/alias/family reconciliation against authorized records; no automatic exclusion, new search or 71 new reading assignments. Do not fill the historical 110 slots. The intended final 200 membership remains unresolved; no changes to the 171 queue, 1,821 EIDs, 52 charges, 20 reservations or G4–G7. Source provenance: prior comparison of four existing Drive CSV registers, December 8 (not a new master).
+
+
+## December 9 evidence reuse — approved 171, available 61, appraised 30
+
+**Status: retrieval/record linkage verified at recorded metadata level; G4/G5 scientific qualification remains open.** Reused [approved 171 CSV](https://drive.google.com/file/d/1e8F6RJw8lG3aVG2fZ-M1NNP2pehhyLTD/view), [available PDF folder](https://drive.google.com/drive/folders/1_CTD_NnFaWxO9eJmMyeAUijD2SbEI7zz), [30-report appraisal register](https://docs.google.com/spreadsheets/d/1JSquPPJQWV1hbJ0dcrW88JKzcw0d6lOO3ThJDV4Q4N0/edit), [full-text checkpoint](https://docs.google.com/document/d/12yi4DukykGqs6TwJWZknh7nQ6SxY_Qzj/edit) and [consolidated audit §§78–83](https://docs.google.com/document/d/1i2jCzpgZHJNZwjy1ajugNLX9KO0UlkGI6jhfDgF2CyU/edit). No new master. The later researcher-declared 200-report selection remains the intended population, exact membership unresolved; the 171-approved queue is a traceable historical working population, not a substitute final selection.
+
+CSV parsed with quoted-field handling. All 171 working IDs distinct and marked APPROVED_FOR_FULL_TEXT. All 61 folder files uniquely linked to 61 queue rows: 46 F filename IDs, 7 normalized exact title matches, 3 unique truncated title-prefix matches and 5 exact normalized appraisal-filename to recorded-identifier links. All 30 appraisal rows (374 recorded PDF pages) link by normalized identifier to an available report. No byte fingerprints recalculated, primary PDFs reread, report versions independently certified, or eligibility statuses amended. Metadata linkage is not full-text identity proof. The nine historical identifier/version warnings from the [pinned checkpoint summary](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/blob/3e92e34bbb830c8fff950bb0e9c3998526b2d1f7/docs/research/cee599/fulltext_checkpoint_20261201/summary.json) are preserved (9 within available inventory); F082/F142 alternate-version restrictions retained.
+
+| Ledger status | 171 approved | 61 available |
+|---|---:|---:|
+| DOCUMENTED | 48 | 47 |
+| RESERVED | 19 | 2 |
+| PROPOSED_NEW_SLOT | 41 | 2 |
+| NOT_LINKED_IN_CPLAN | 63 | 10 |
+| Total | 171 | 61 |
+
+61/171 = 35.67% at this historical report-level retrieval denominator; 110 not represented in this folder. Do not compute coverage of the intended 200. 30/61 structured appraisals; remaining 31 lack a match to this particular register, not necessarily previous investigations. All 30 combined-version human validation fields remain pending. 47 documented budget records are not equivalent to 47 scientifically qualified reports; annotation counts and namespaces vary by checkpoint (37 annotated in the earlier synchronized lineage; 47 in later audit). Reconcile the 14 other budget statuses before additional intensive work. Historical 52 charges/20 reservations are not replaced by the subset count.
+
+### Subset traceability to provisional selections
+
+Exact normalized stored identifier presence only (A uses its DOI field; do not infer nonidentity from missing links). Available 61 matches A/C-P/C-PLAN: 32 / 58 / 51. Appraised 30 matches: 30 / 30 / 30. Neither intersection, union nor largest overlap authorizes the intended 200. Original versions, researcher decisions, and all eligibility routes preserved. A is reconstructed, C-P and C-PLAN provisional; historical B unavailable.
+
+| Historical F ID | Recorded identifier | PDF linkage basis | Historical budget | Appraisal sheet row | A / C-P / C-PLAN | Identity caution |
+|---|---|---|---|---:|---|---|
+| F001 | 10.1016/j.apenergy.2016.06.019 | Title prefix | DOCUMENTED | 14 | Y / Y / Y | Not re-adjudicated |
+| F002 | 10.1016/j.engappai.2025.112529 | F filename ID | DOCUMENTED | — | — / Y / Y | Not re-adjudicated |
+| F003 | 10.1016/j.segan.2023.101096 | Normalized title | DOCUMENTED | 13 | Y / Y / Y | Not re-adjudicated |
+| F004 | 10.1049/gtd2.13025 | Title prefix | DOCUMENTED | 4 | Y / Y / Y | Not re-adjudicated |
+| F005 | 10.1049/hve2.70024 | Normalized title | DOCUMENTED | 25 | Y / Y / Y | Not re-adjudicated |
+| F006 | 10.1109/ecti-con54298.2022.9795360 | Normalized title | DOCUMENTED | 18 | Y / Y / Y | Not re-adjudicated |
+| F007 | 10.1109/pesgm58988.2026.11693429 | F filename ID | DOCUMENTED | — | — / Y / Y | Not re-adjudicated |
+| F008 | 10.1109/tcst.2021.3120494 | Normalized title | DOCUMENTED | 5 | Y / Y / Y | Not re-adjudicated |
+| F009 | 10.1109/tia.2025.3552367 | F filename ID | DOCUMENTED | — | — / Y / Y | Historical identity HOLD |
+| F010 | 10.1109/tpwrd.2022.3171204 | F filename ID | DOCUMENTED | 6 | Y / Y / Y | Not re-adjudicated |
+| F011 | 10.1109/tpwrd.2023.3292569 | F filename ID | DOCUMENTED | 20 | Y / Y / Y | Not re-adjudicated |
+| F012 | 10.1109/tsg.2012.2217385 | F filename ID | DOCUMENTED | 19 | Y / Y / Y | Not re-adjudicated |
+| F013 | 10.1109/tsg.2014.2365452 | F filename ID | DOCUMENTED | — | — / Y / Y | Not re-adjudicated |
+| F014 | 10.1109/tsg.2022.3213764 | F filename ID | DOCUMENTED | 21 | Y / Y / Y | Not re-adjudicated |
+| F015 | isbn 978-1-922746-69-6 | Appraisal filename + ID | DOCUMENTED | 31 | Y / Y / Y | Not re-adjudicated |
+| F016 | 10.1016/j.enconman.2016.04.087 | F filename ID | DOCUMENTED | 15 | Y / Y / Y | Not re-adjudicated |
+| F017 | 10.1016/j.est.2024.114732 | Appraisal filename + ID | DOCUMENTED | 9 | Y / Y / Y | Not re-adjudicated |
+| F018 | 10.1016/j.rineng.2022.100592 | F filename ID | DOCUMENTED | 7 | Y / Y / Y | Not re-adjudicated |
+| F019 | 10.1016/j.scs.2026.107757 | F filename ID | DOCUMENTED | — | — / Y / Y | Not re-adjudicated |
+| F020 | 10.1049/icp.2023.0873 | F filename ID | DOCUMENTED | 16 | Y / Y / Y | Not re-adjudicated |
+| F021 | 10.1080/01430750.2025.2507132 | Title prefix | DOCUMENTED | 17 | Y / Y / Y | Not re-adjudicated |
+| F022 | 10.1109/ceege66246.2025.11182496 | F filename ID | DOCUMENTED | 8 | Y / Y / Y | Not re-adjudicated |
+| F023 | 10.1109/oajpe.2026.3727423 | F filename ID | DOCUMENTED | — | — / Y / Y | Not re-adjudicated |
+| F024 | 10.1109/oajpe.2026.3733304 | F filename ID | DOCUMENTED | 29 | Y / Y / Y | Not re-adjudicated |
+| F025 | 10.1109/peci65443.2025.11063341 | F filename ID | DOCUMENTED | 12 | Y / Y / Y | Not re-adjudicated |
+| F026 | 10.1109/pesgm51994.2024.10688510 | F filename ID | DOCUMENTED | 22 | Y / Y / Y | Not re-adjudicated |
+| F027 | 10.1109/pesgm58988.2026.11693150 | F filename ID | DOCUMENTED | 24 | Y / Y / Y | Not re-adjudicated |
+| F028 | 10.1109/pmaps.2018.8440211 | F filename ID | DOCUMENTED | 23 | Y / Y / Y | Historical identity HOLD |
+| F029 | 10.33899/arej.v31i3.64951 | F filename ID | DOCUMENTED | 3 | Y / Y / Y | Historical identity HOLD |
+| F030 | 10.3390/en13133411 | Appraisal filename + ID | DOCUMENTED | 11 | Y / Y / Y | Not re-adjudicated |
+| F031 | 10.1016/j.ecmx.2026.101960 | F filename ID | DOCUMENTED | 30 | Y / Y / Y | Not re-adjudicated |
+| F032 | 10.1016/j.energy.2026.140638 | F filename ID | DOCUMENTED | — | — / Y / Y | Not re-adjudicated |
+| F033 | 10.1186/s42162-026-00643-8 | F filename ID | DOCUMENTED | — | — / Y / Y | Not re-adjudicated |
+| F034 | 10.1016/j.csite.2025.107026 | F filename ID | DOCUMENTED | — | — / Y / Y | Not re-adjudicated |
+| F035 | 10.1016/j.enconman.2025.119539 | Appraisal filename + ID | DOCUMENTED | 2 | Y / Y / Y | Not re-adjudicated |
+| F036 | 10.1016/j.epsr.2022.108447 | F filename ID | DOCUMENTED | — | — / Y / Y | Not re-adjudicated |
+| F037 | 10.1016/j.ijepes.2022.108639 | F filename ID | DOCUMENTED | — | — / Y / Y | Not re-adjudicated |
+| F038 | 10.1016/j.ijepes.2026.111601 | Normalized title | DOCUMENTED | 28 | Y / Y / Y | Not re-adjudicated |
+| F039 | 10.1016/j.segan.2023.101048 | F filename ID | DOCUMENTED | — | — / Y / Y | Not re-adjudicated |
+| F040 | 10.1109/61.915478 | F filename ID | DOCUMENTED | — | — / Y / Y | Historical identity HOLD |
+| F041 | 10.1109/61.915479 | F filename ID | DOCUMENTED | — | — / Y / Y | Historical identity HOLD |
+| F042 | 10.1109/energytech.2012.6304673 | Normalized title | DOCUMENTED | 26 | Y / Y / Y | Historical identity HOLD |
+| F043 | 10.1109/repc71040.2026.00017 | Normalized title | DOCUMENTED | 27 | Y / Y / Y | Not re-adjudicated |
+| F044 | 10.3390/electronics11071042 | Appraisal filename + ID | DOCUMENTED | 10 | Y / Y / Y | Not re-adjudicated |
+| F049 | 10.1016/j.epsr.2023.109455 | F filename ID | PROPOSED_NEW_SLOT | — | — / — / Y | Not re-adjudicated |
+| F051 | 10.1016/j.ijepes.2014.09.040 | F filename ID | PROPOSED_NEW_SLOT | — | — / — / Y | Not re-adjudicated |
+| F066 | 10.1109/itec63604.2025.11098129 | F filename ID | NOT_LINKED_IN_CPLAN | — | — / Y / — | Not re-adjudicated |
+| F080 | 10.1016/j.eng.2020.06.016 | F filename ID | DOCUMENTED | — | — / Y / Y | Not re-adjudicated |
+| F081 | 10.1109/ptc.2019.8810784 | F filename ID | DOCUMENTED | — | — / Y / Y | Historical identity HOLD |
+| F082 | 10.1109/tsg.2023.3339374 | F filename ID | RESERVED | — | Y / Y / Y | Historical identity HOLD |
+| F083 | 10.3390/en4081178 | F filename ID | DOCUMENTED | — | — / Y / Y | Not re-adjudicated |
+| F109 | 10.1109/tsg.2015.2390624 | F filename ID | NOT_LINKED_IN_CPLAN | — | — / Y / — | Not re-adjudicated |
+| F135 | arxiv:2607.00935 | F filename ID | RESERVED | — | — / Y / Y | Not re-adjudicated |
+| F140 | 10.1016/j.epsr.2025.112663 | F filename ID | NOT_LINKED_IN_CPLAN | — | — / Y / — | Not re-adjudicated |
+| F142 | 10.1016/j.jcp.2021.110938 | F filename ID | NOT_LINKED_IN_CPLAN | — | Y / — / — | Historical identity HOLD |
+| F149 | 10.1109/isitia66279.2025.11137501 | F filename ID | NOT_LINKED_IN_CPLAN | — | — / Y / — | Not re-adjudicated |
+| F153 | 10.1109/pesgm52003.2023.10252751 | F filename ID | NOT_LINKED_IN_CPLAN | — | — / Y / — | Not re-adjudicated |
+| F158 | 10.1109/tia.2020.2986990 | F filename ID | NOT_LINKED_IN_CPLAN | — | — / Y / — | Not re-adjudicated |
+| F160 | 10.1109/tpwrd.2012.2193423 | F filename ID | NOT_LINKED_IN_CPLAN | — | — / Y / — | Not re-adjudicated |
+| F163 | 10.1109/tte.2019.2946063 | F filename ID | NOT_LINKED_IN_CPLAN | — | — / Y / — | Not re-adjudicated |
+| F170 | 10.3390/en13102571 | F filename ID | NOT_LINKED_IN_CPLAN | — | — / Y / — | Not re-adjudicated |
+
+### Priority scientific evidence reuse (existing anchors only)
+
+| Report | Existing source anchor | Reusable conclusion | G4/G5 exception to retain |
+|---|---|---|---|
+| F031, Krama, 10.1016/j.ecmx.2026.101960 | Appraisal row 30, PDF pp.5–7,10–15, Eqs.7–12, Fig.9; existing FT-007 | Field offered/delivered power and rectifier measurements distinguish charger/battery limitation in tested sessions | Duration discrepancy remains open; device-specific fit, no synchronized transformer thermal state. R07/R10/R14 HOLD. |
+| F034, Tan, 10.1016/j.csite.2025.107026 | FT-008 pp.6–8,14,17–19 Figs.7,18–19 | Steady CFD and measured charger temperature/airflow evidence support cooling mechanism | Steady model cannot identify thermal capacitance; no delivered-energy or upstream coupled validation. |
+| F080, 10.1016/j.eng.2020.06.016 | SUPR-117 fields 4–5,8–10 pp.3–5,10–11 Eqs.1–13 Table 4 | Battery cooling/charging coordination; ANN is not automatically physics-informed | Experiments at 25°C not extreme-heat validation; temperature, stage time, cooling-energy and supplementary-reference issues unresolved. Battery cooling is not EVSE cooling T3. |
+| F083, 10.3390/en4081178 | Existing SUPR-240 approved G3 extraction | Battery-local charging control/model evidence | Exact parameter values and heat-balance discrepancy pending; no measured grid coupling. |
+
+All four are DOCUMENTED in the approved CSV with pending source/human qualification. No new extraction or reading charge. Next: reuse the linked appraisal rows, existing original-source anchors and claim lineages; qualify report identity and outstanding contribution-level G4/G5 fields; retain conflicting evidence. Do not copy old claims into a new count. R07/R10/R14/R16/R19/R20/R21 and G4–G7 remain open/HOLD as applicable; no model or experiment authorization. Exact 200 membership needs explicit roster authority, not repeated screening.
