@@ -3,6 +3,14 @@
 **Effective date:** 2026-10-08  
 **Purpose:** single current entry point for humans and AI systems.
 
+## Current execution and problem-led method selection — 2026-12-08
+
+> We select mathematics to solve our engineering research problem. We do not create engineering problems to apply mathematics.
+
+Current execution is the [systematic scoping review](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/blob/3e92e34bbb830c8fff950bb0e9c3998526b2d1f7/docs/research/cee599/2026-12-01_SYSTEMATIC_SCOPING_REVIEW_GOVERNING_SCOPE.md), not a restart of the historical engineering experiments. Follow the frozen review protocol and unresolved corpus reconciliation. See the [thermal execution register](governance/THERMAL_RESEARCH_EXECUTION_REGISTER_V1.md) and [Chapter 2](../thesis/02_literature_theory/README.md). The approved [eight-component working roster](thermal_sos_functional_architecture/SELECTED_EIGHT_COMPONENTS_WORKING_RESEARCH_BASELINE_V1.md) is retained; it is not a validated eight-state model. Review questions are not a silent amendment to the final thesis-question authority.
+
+Select the simplest scientifically adequate method from the actual physical mechanism, evidence and SO1–SO3. Require a documented limitation, applicable assumptions and falsifiable comparator before adding complexity. No new model training, simulation, data acquisition or acceptance-gate closure during review. Prior exploratory results remain provenance. The approved title, objectives, physical scope, state-time definitions, resilience and two-pathway sustainability authorities are unchanged.
+
 ## AI / agent entry point
 
 Any AI or autonomous agent working on the active thesis should first load:
