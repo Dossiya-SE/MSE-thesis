@@ -1,5 +1,7 @@
 # Figure–Table–Equation Register
 
+> **8 December 2026 — historical evidence precedence:** The original register below is preserved as provenance for its declared scientific scope and date. It does not control active thermal review eligibility, research questions, hypotheses, experimental execution or scientific admission. For current work, use [current authority index](../../project/CURRENT_THESIS_AUTHORITY_INDEX_V1.md), [Chapter 2](../02_literature_theory/README.md) and [review execution register](../../project/governance/THERMAL_RESEARCH_EXECUTION_REGISTER_V1.md). Reuse only scope-compatible, source-qualified evidence; do not repeat historical investigations or promote historical status labels to current findings.
+
 **Purpose:** prevent disconnected visuals, duplicate mathematics, notation drift, and figures without a scientific question.
 
 ## Artifact rule

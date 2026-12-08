@@ -1,5 +1,7 @@
 # Engineering of Power–Electrified Transportation Interdependencies for Resilience
 
+> **8 December 2026 — active review precedence:** [Current thesis authority](project/CURRENT_THESIS_AUTHORITY_INDEX_V1.md), [Chapter 2](thesis/02_literature_theory/README.md) and [execution register](project/governance/THERMAL_RESEARCH_EXECUTION_REGISTER_V1.md) govern. Current scientific work is literature review only. The intended 200-report membership remains unresolved; no new screening, modeling or scientific gate release.
+
 **Degree:** Master of Science in Engineering (MSE), Sustainable Engineering  
 **Scientific keyword reference:** [313 terms and 34 mathematical formula entries](key-words/README.md)  
 **AI research entry point:** [`AI_RESEARCH_INSTRUCTIONS.md`](AI_RESEARCH_INSTRUCTIONS.md)  
@@ -63,7 +65,7 @@ coupling quantity ≠ state unless independent dynamics require it
 transition time ≠ propagation delay ≠ service-consequence time ≠ recovery time ≠ aging/degradation horizon
 ```
 
-## Active literature checkpoints — 2026-10-08
+## Historical literature checkpoints — 2026-10-08
 
 - Module 01, P01–P10: `project/module_01_transformer_thermal_state_physics/`; physics evidence audited at unequal depths; Power reduced model **NOT FROZEN**.
 - Module 02, P11: `project/module_02_transformer_thermal_parameter_identification_state_estimation/MODULE_02_PAPER_AUDIT_P11_V1.md`; Souza et al. (2026), ambient-conditioned top-oil parameter identification, with explicit uncertainty/transfer limitations.

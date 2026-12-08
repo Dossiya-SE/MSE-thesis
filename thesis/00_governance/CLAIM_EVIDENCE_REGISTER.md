@@ -1,6 +1,8 @@
 # Claim–Evidence Register
 
-**Status:** CURRENT / SYNCHRONIZED WITH RQ–SO–H v4.0  
+> **8 December 2026 — historical evidence precedence:** The original register below is preserved as provenance for its declared scientific scope and date. It does not control active thermal review eligibility, research questions, hypotheses, experimental execution or scientific admission. For current work, use [current authority index](../../project/CURRENT_THESIS_AUTHORITY_INDEX_V1.md), [Chapter 2](../02_literature_theory/README.md) and [review execution register](../../project/governance/THERMAL_RESEARCH_EXECUTION_REGISTER_V1.md). Reuse only scope-compatible, source-qualified evidence; do not repeat historical investigations or promote historical status labels to current findings.
+
+**Status:** HISTORICAL — original entries preserved; not the active thermal-review authority.
 **Scientific authority:** `../../project/CANONICAL_RQ_SO_HYPOTHESES_V4.md`  
 **Framework authority:** `../../project/CANONICAL_7_STAGE_FRAMEWORK_V2.md`  
 **Writing/inference authority:** `SCIENTIFIC_WRITING_AND_INFERENCE_STANDARD_V1.md`

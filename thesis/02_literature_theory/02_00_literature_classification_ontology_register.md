@@ -1,6 +1,8 @@
 # Chapter 2 Literature Classification and Ontology Register — v1.0
 
-**Status:** ACTIVE / CONTROLLED EVIDENCE REGISTER  
+> **8 December 2026 — historical evidence precedence:** The original register below is preserved as provenance for its declared scientific scope and date. It does not control active thermal review eligibility, research questions, hypotheses, experimental execution or scientific admission. For current work, use [current authority index](../../project/CURRENT_THESIS_AUTHORITY_INDEX_V1.md), [Chapter 2](../02_literature_theory/README.md) and [review execution register](../../project/governance/THERMAL_RESEARCH_EXECUTION_REGISTER_V1.md). Reuse only scope-compatible, source-qualified evidence; do not repeat historical investigations or promote historical status labels to current findings.
+
+**Status:** HISTORICAL — original entries preserved; not the active thermal-review authority.
 **Date:** 2026-09-18  
 **Chapter:** 2 — Literature Review and Theoretical Foundations  
 **Scientific contract:** frozen Chapter I  
