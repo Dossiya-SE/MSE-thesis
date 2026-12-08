@@ -39,7 +39,25 @@ jobs:
         flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
     - name: Test repository and row-level evidence
       run: |
-        python -m pytest --ignore=models/H1/M0/tests --ignore=models/H1/M1/tests
+        python -m pytest --ignore=models/H1/M0/tests --ignore=models/H1/M1/tests --ignore=tests/phase1_benchmark
+    - name: Verify frozen benchmark input identities and run benchmark suite
+      if: ${{ !cancelled() }}
+      shell: bash
+      run: |
+        set -euo pipefail
+        mkdir -p "${RUNNER_TEMP}/phase1-benchmark-regression"
+        cd "${RUNNER_TEMP}/phase1-benchmark-regression"
+        curl --fail --location --silent --show-error "https://raw.githubusercontent.com/MATPOWER/matpower/2e0ef79a6c4526858ee923491d92781ad4507fb7/data/case33bw.m" -o case33bw.m
+        curl --fail --location --silent --show-error "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/SiouxFalls/SiouxFalls_net.tntp" -o SiouxFalls_net.tntp
+        curl --fail --location --silent --show-error "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/SiouxFalls/SiouxFalls_trips.tntp" -o SiouxFalls_trips.tntp
+        test "$(git hash-object case33bw.m)" = "97e510bee25c543de0453959672fe86b40a999c8"
+        test "$(git hash-object SiouxFalls_net.tntp)" = "66d0eca4ddcfb82f861bea040060deab7a741b2f"
+        test "$(git hash-object SiouxFalls_trips.tntp)" = "db70eda57738877811e9ac07c25a567973d3b6a0"
+        export PHASE1_CASE33BW="$PWD/case33bw.m"
+        export PHASE1_SIOUX_NET="$PWD/SiouxFalls_net.tntp"
+        export PHASE1_SIOUX_OD="$PWD/SiouxFalls_trips.tntp"
+        cd "${GITHUB_WORKSPACE}"
+        python -m pytest tests/phase1_benchmark
     - name: Test retained M0 package in isolated import process
       if: ${{ !cancelled() }}
       env:

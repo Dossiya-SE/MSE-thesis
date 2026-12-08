@@ -15,7 +15,7 @@ def test_selection_is_outcome_blind_and_distinct():
         rows.append({
             "feeder_id": f"F{i}",
             "C_geo": "true", "C_road": "true", "C_interface": "true", "C_hazard": "true", "C_computable": "true",
-            "N_P": str(100 + x), "N_T": str(200 + 2*x), "N_I": str(10 + x), "P_max": str(5 + x),
+            "N_P": str(100 + x), "N_T": str(200 + 2*x), "N_I": str(10 + x), "P_0": str(5 + x),
             "L_T": str(20 + x), "R_T": str(1 + x/10), "E_H": str(x/10)
         })
     result = mod.select(rows)

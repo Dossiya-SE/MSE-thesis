@@ -186,7 +186,9 @@ def _integral_linear(ts: TimeSeries, start: datetime, end: datetime) -> float:
     interior = x[(x > lo) & (x < hi)]
     grid = np.concatenate(([lo], interior, [hi]))
     vals = np.interp(grid, x, y)
-    return float(np.trapz(vals, grid))
+    # NumPy 2 introduced trapezoid; retain the NumPy 1.x locked environment.
+    integrate = np.trapezoid if hasattr(np, "trapezoid") else np.trapz
+    return float(integrate(vals, grid))
 
 
 def reconstructed_session_energy_kwh(trace: SessionTrace) -> float:
