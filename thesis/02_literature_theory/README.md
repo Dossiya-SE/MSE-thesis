@@ -34,6 +34,8 @@ This is a working synthesis of prior charting, not a fresh original-paper apprai
 
 **Review completion:** exact intended 200-report membership unresolved; do not append 29 records or repeat screening. Reuse the 30 prior appraisals (374 pages) and supplements without recounting. Recover G2 provenance, resolve G4 eligibility and G5 charting exceptions, complete G6 synthesis and G7 reporting. R07/R10/R14/R16/R19/R20/R21 remain HOLD as applicable. No new modeling, data acquisition or scientific release.
 
+December 9: the [master and queue identity reconciliation](../../project/THERMAL_200_PAPER_EXECUTION_REGISTER_P14_P200_V1.md#december-9--canonical-master-and-historical-queue-identity-reconciliation) confirms seven October DOI links across the master and later registers; 70 remain unresolved. Existing 1,821 EIDs and recorded routes are preserved; exact 200-report membership is OPEN. Reuse qualified source anchors and do not automatically promote title matches or retrieval routes into full-text eligibility. No new screening or scientific experiments.
+
 ## Historical evidence register
 
 - **[Stage-1 Evidence and Ontology Register v2 — FINAL](../../project/stage1_v2/Stage1_Evidence_and_Ontology_Register_v2_FINAL.md)** — historical September Stage-1 literature-to-ontology record; defines the semantic entity object, core relation object, secondary metadata, controlled evidence statuses, six G1 gates, and Stage-1/Stage-2 boundary.
