@@ -339,3 +339,32 @@ Historical October table and slot statuses above remain unchanged. Parsed 187 P0
 | P134 | 10.1007/s41104-025-00157-7 | — | C-P061 | C-PLAN-053 | F079 | RESERVED |
 
 Match totals A=2, C-P=6, C-PLAN=5, F=5; union=6, unmatched=71. No ambiguous multiple matches for these six within each register. Match establishes report-identifier correspondence only, not study identity, full-text qualification or eligibility. All five linked F records remain pending source-level qualification; reuse the already documented evidence, preserve the reservation, do not treat C-P117 as a new reading authorization. The 71 unmatched records require identity/alias/family reconciliation against authorized records; no automatic exclusion, new search or 71 new reading assignments. Do not fill the historical 110 slots. The intended final 200 membership remains unresolved; no changes to the 171 queue, 1,821 EIDs, 52 charges, 20 reservations or G4–G7. Source provenance: prior comparison of four existing Drive CSV registers, December 8 (not a new master).
+
+## December 9 — canonical master and historical queue identity reconciliation
+
+Read-only comparison with the existing, researcher-controlled screening workbook, not a new screening pass. Original workbook SHA-256 `0e1aecb0a80b0362aadfc6984a37a64edebe800fc1869bfa29589f1f02fc3c4a` independently matched the archived fingerprint; Python OOXML read of Screening confirms 1,821 unique EIDs, 1,495 retrieval/clarification routes, 114 supporting routes and 212 contextual/excluded routes. Source authority: [existing consolidated thesis audit, §78.1 and earlier master reconciliation](https://docs.google.com/document/d/1i2jCzpgZHJNZwjy1ajugNLX9KO0UlkGI6jhfDgF2CyU/edit). Master remains unchanged.
+
+Exact normalized DOI comparison of all 77 October identifiers against the master yields four unique matches; no multiple matches. One additional candidate (P034) was not among the six matches across the four later selection/queue registers recorded above.
+
+| October slot | Master worksheet row | EID | Recorded role/route |
+|---|---:|---|---|
+| P031 | 556 | 2-s2.0-84857642900 | CORE-T / INCLUDE_TO_FULLTEXT |
+| P032 | 518 | 2-s2.0-84878314927 | CORE-T / INCLUDE_TO_FULLTEXT |
+| P033 | 511 | 2-s2.0-85027925018 | CORE-T / INCLUDE_TO_FULLTEXT |
+| P034 | 212 | 2-s2.0-85183524194 | CORE-T / INCLUDE_TO_FULLTEXT |
+
+Union across the master and four existing later registers: seven of 77 October candidates have exact DOI links; 70 have no such link in those five sources. The four master matches and prior six selection/queue matches overlap by three. No DOI/title conflict found by exact punctuation-normalized title comparison of the 77 October titles with the four later selection/queue registers; master title-alias matching and report-family reconciliation remain OPEN. P041 has existing Original PDF evidence row 7 in the master workbook's supporting sheet, explicitly outside the Stream 1 exact-DOI population; reuse its prior charger-side appraisal, not a new screening decision. It does not establish an upstream measured transformer thermal restriction. P034's retrieval route is not full-text eligibility or authorization to investigate a new paper. Preserve the existing six-link overlay and four documented charges/one reservation for linked historical F records.
+
+### Historical 171-report queue versus three candidate 200-report versions
+
+Parsed the existing A, C-P, C-PLAN and F CSVs with quote-aware CSV parsing, lowercased trimmed DOI identifiers after stripping DOI URL prefixes, and compared normalized exact titles separately. All four denominators reproduced. The exact-title-only counts are corroborating identity leads, not authorized merges, particularly when a DOI is absent, non-DOI identifier is present, or a family/version relationship is unclear.
+
+| Register | Existing recorded links among 171 | Unique exact DOI matches | Additional unique exact-title-only matches | Unique DOI or exact title | Remaining without either exact match |
+|---|---:|---:|---:|---:|---:|
+| A | 65 | 63 | 2 | 65 | 106 |
+| C-P | 134 | 129 | 5 | 134 | 37 |
+| C-PLAN | 108 | 103 | 2 | 105 | 66 |
+
+No conflicting recorded link among the unique exact DOI matches was found. Additional title-only leads: A F015→190, F136→193; C-P F015→C-P033, F085→C-P070, F134→C-P071, F135→C-P072, F136→C-P060; C-PLAN F015→C-PLAN-052, F136→C-PLAN-072. These are recorded identity leads only; reconcile other identifiers and the three-link C-PLAN difference before acceptance. Absence of an exact match is not a scientific exclusion, a missing PDF or a separate study. Counts overlap and cannot be added across versions.
+
+**Decision:** exact intended 200-report membership remains OPEN; do not select one of the provisional lists, append 29 arbitrary papers, restart screening, fill October slots, acquire new scientific data or allocate new intensive readings. Preserve 52 charges, 20 reservations and existing researcher decisions. Reuse already charted evidence in the existing F records, prioritizing unresolved R07/R10/R21 physical-mechanism fields within authorized appraisals. Seven R requirements and G4–G7 remain open/HOLD. This is a bounded identity reconciliation, not a new evidence register, completed full-text qualification, or certified literature gap.
