@@ -1,14 +1,20 @@
 # Chapter 2 — Literature Review and Theoretical Foundations
 
-**Canonical thesis title:** **Physics-Based Mathematical Engineering of Power–Transportation Interdependencies for Resilience**  
-**Title authority:** `../../project/CANONICAL_THESIS_TITLE_V1.md`
+**Canonical thesis title:** **Engineering of Power–Electrified Transportation Interdependencies for Resilience**  
+**Title authority:** [`CANONICAL_THESIS_TITLE_V3.md`](../../project/CANONICAL_THESIS_TITLE_V3.md)
 
 **Writing/inference authority:** `../00_governance/SCIENTIFIC_WRITING_AND_INFERENCE_STANDARD_V1.md`  
-**Scientific authority:** `../../project/CANONICAL_RQ_SO_HYPOTHESES_V3.md`
+**Scientific authority:** [Frozen thermal objectives](../../project/CANONICAL_THERMAL_INTERDEPENDENCY_RESEARCH_OBJECTIVES_V1.md), [thermal scope](../../project/CANONICAL_THERMAL_INTERDEPENDENCY_SCOPE_V1.md), and [current authority index](../../project/CURRENT_THESIS_AUTHORITY_INDEX_V1.md).
 
-## Controlled evidence register
+## Active review and evidence register
 
-- **[Stage-1 Evidence and Ontology Register v2 — FINAL](../../project/stage1_v2/Stage1_Evidence_and_Ontology_Register_v2_FINAL.md)** — active frozen Stage-1 literature-to-ontology authority; defines the semantic entity object, core relation object, secondary metadata, controlled evidence statuses, six G1 gates, and Stage-1/Stage-2 boundary.
+The [1 December systematic scoping review directive](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/blob/3e92e34bbb830c8fff950bb0e9c3998526b2d1f7/docs/research/cee599/2026-12-01_SYSTEMATIC_SCOPING_REVIEW_GOVERNING_SCOPE.md) governs current execution. Apply the frozen review PCC, eligibility, screening and charting rules. Review RQ1–RQ5 are not a new amendment to this repository's final thesis-question wording. The intended 200-report selection is unresolved; the historical 171-report full-text queue is not interchangeable with any of the three 200-row lists. Preserve all decisions and original evidence; do not restart screening or allocate additional intensive reading from ledger arithmetic.
+
+Use the [existing component/interface matrix](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/blob/3e92e34bbb830c8fff950bb0e9c3998526b2d1f7/docs/research/CEE599_NINE_PAPER_EIGHT_COMPONENT_INTERFACE_MATRIX_2026-11-20.md) and [adversarial prior-art test](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/blob/3e92e34bbb830c8fff950bb0e9c3998526b2d1f7/docs/research/CEE599_GAP_01_03_ADVERSARIAL_PRIOR_ART_TEST_2026-11-20.md) as traceable provisional synthesis, not as final eligibility or confirmed novelty. The October records below are historical/reusable evidence where compatible with the current scope.
+
+## Historical evidence register
+
+- **[Stage-1 Evidence and Ontology Register v2 — FINAL](../../project/stage1_v2/Stage1_Evidence_and_Ontology_Register_v2_FINAL.md)** — historical September Stage-1 literature-to-ontology record; defines the semantic entity object, core relation object, secondary metadata, controlled evidence statuses, six G1 gates, and Stage-1/Stage-2 boundary.
 
 - **[Stage-1 v2 Exit-Gate Audit](../../project/STAGE1_EXIT_GATE_AUDIT_V2_2026-09-18.md)** — final pre-Stage-2 audit; **64/64 direct synchronization/machine-contract checks PASS; generic Stage-1 framework PASS — FROZEN**. Case-specific gates remain separate.
 
@@ -17,7 +23,7 @@
 - **[Accepted Core Evidence v1.0](02_00c_accepted_core_evidence.md)** — sources already admissible for bounded Chapter-2 claims; each entry records what it supports and what it must not be used to claim.
 - **[Deeper Research and Reading Queue v1.0](02_00d_deeper_research_and_reading_queue.md)** — P0/P1/P2 open questions, under-sourced mathematical constructs, direct-evidence gaps, and arXiv items requiring deeper reading or publication verification.
 
-- **[Chapter 2 Literature Classification and Ontology Register v1.0](02_00_literature_classification_ontology_register.md)** — controlled classification authority for evidence type, system role, network representation, dependency direction, mechanism, dynamics, model family, information/organization, resilience, uncertainty, intervention, sustainability consequence, validation maturity, and RQ/SO/H traceability. It contains the current verified core reference set and a separately labelled arXiv discovery lane.
+- **[Chapter 2 Literature Classification and Ontology Register v1.0](02_00_literature_classification_ontology_register.md)** — historical classification record for evidence type, system role, network representation, dependency direction, mechanism, dynamics, model family, information/organization, resilience, uncertainty, intervention, sustainability consequence, validation maturity, and RQ/SO/H traceability. It contains the current verified core reference set and a separately labelled arXiv discovery lane.
 
 ## Purpose
 
@@ -25,23 +31,13 @@ Determine what is established, contradictory, limited, unvalidated and unresolve
 
 ## Core review blocks
 
-- systems and systems-of-systems;
-- infrastructure dependency/interdependency definitions;
-- multilayer/network-of-networks representation;
-- power-system foundations;
-- transportation-system foundations;
-- power–transportation coupling;
-- informational/cyber dependencies;
-- organizational/institutional dependencies;
-- dynamic/cascading/recovery and spatiotemporal propagation;
-- observation/estimation/control;
-- viability/invariance/reachability and uncertainty;
-- conventional resilience curves/metrics;
-- intervention effectiveness and resource efficiency;
-- resilience–sustainability consequences and accounting boundaries;
-- robust/multiobjective engineering decision under uncertainty;
-- adaptive/sequential transformation as a conditional extension;
-- intersection-gap synthesis.
+| Objective | Scientific evidence to synthesize |
+|---|---|
+| SO1 — Identify and qualify | Eight approved components; device thermal states, limits and directed intersystem mechanisms. Distinguish ordinary electrical transfer and common heat exposure from qualified thermal interdependency. |
+| SO2 — Model state-time evolution | Conservation, thermal storage and heat rejection, equipment-specific capability laws, algebraic ports, implemented controls, parameter identifiability and model validity. |
+| SO3 — Quantify consequences | Critical thermal transitions, attributable propagation delays, required electricity/mobility service and recovery where modeled. Retain bounded downstream sustainability assessment and SDG traceability only where supported. |
+
+Use the [approved component roster](../../project/thermal_sos_functional_architecture/SELECTED_EIGHT_COMPONENTS_WORKING_RESEARCH_BASELINE_V1.md). General network theory, optimization, machine learning and other methods enter only when required by a documented thermal research question. Existing model and control studies are prior art; their presence in the review does not authorize new modeling or ML development.
 
 ## Evidence object
 
@@ -77,13 +73,13 @@ For every thesis-critical concept, maintain:
 }
 ```
 
-Mandatory concepts include dependency, interdependency, interface, service requirement, resilience, viability, reachability/recovery, probability/confidence, criticality, effectiveness, efficiency, sustainability, feasibility and transformation.
+Mandatory concepts are thermal state, directional thermal interdependency, capability/constraint, transition time, propagation delay, electricity and mobility service, and resilience. Additional mathematical or sustainability concepts are included only as necessary and source-qualified.
 
 A concept must not be treated as measured/modelled until its operational representation and validity boundary are declared.
 
 ## Search discipline
 
-Primary evidence enters through the active de novo search/FTEE/EGMIV protocols. Historical corpora may audit coverage but may not bypass current eligibility rules.
+Continue the existing systematic scoping review under the linked December directive; do not initiate a new de novo search or competing master. Reuse existing full-text evidence where it meets the frozen protocol and distinguish extraction, eligibility, study identity and scientific admission.
 
 Novelty remains a separate reproducible audit. Absence from a selected review corpus is not proof of absence from the field.
 
