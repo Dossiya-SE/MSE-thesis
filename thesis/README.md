@@ -1,6 +1,8 @@
 # ASU MSE Thesis Document Architecture — Thermal-Interdependency Direction
 
-**Thesis title:** **Physics-Based Mathematical Engineering of Power–Electrified Transportation Interdependencies for Resilience**  
+> **8 December 2026 — active review precedence:** [Current thesis authority](../project/CURRENT_THESIS_AUTHORITY_INDEX_V1.md), [Chapter 2](../thesis/02_literature_theory/README.md) and [execution register](../project/governance/THERMAL_RESEARCH_EXECUTION_REGISTER_V1.md) govern. GO/SO1–SO3 and the approved eight-component roster remain unchanged. Final thesis questions and hypotheses remain open. Historical seven-objective records are not active requirements. Current work is literature review only; no new modeling or gate release.
+
+**Thesis title:** **Engineering of Power–Electrified Transportation Interdependencies for Resilience**  
 **Degree:** Master of Science in Engineering (MSE), Sustainable Engineering  
 **Current scope:** [`../project/CANONICAL_THERMAL_INTERDEPENDENCY_SCOPE_V1.md`](../project/CANONICAL_THERMAL_INTERDEPENDENCY_SCOPE_V1.md) + [`../project/CANONICAL_EXTREME_HEAT_THERMAL_INTERDEPENDENCY_STATE_TIME_SCOPE_AMENDMENT_V4.md`](../project/CANONICAL_EXTREME_HEAT_THERMAL_INTERDEPENDENCY_STATE_TIME_SCOPE_AMENDMENT_V4.md)  
 **State-time definitions:** [`../project/CANONICAL_STATE_TIME_DEFINITIONS_V1.md`](../project/CANONICAL_STATE_TIME_DEFINITIONS_V1.md)  
