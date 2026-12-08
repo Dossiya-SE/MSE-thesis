@@ -435,3 +435,68 @@ Exact normalized stored identifier presence only (A uses its DOI field; do not i
 | F083, 10.3390/en4081178 | Existing SUPR-240 approved G3 extraction | Battery-local charging control/model evidence | Exact parameter values and heat-balance discrepancy pending; no measured grid coupling. |
 
 All four are DOCUMENTED in the approved CSV with pending source/human qualification. No new extraction or reading charge. Next: reuse the linked appraisal rows, existing original-source anchors and claim lineages; qualify report identity and outstanding contribution-level G4/G5 fields; retain conflicting evidence. Do not copy old claims into a new count. R07/R10/R14/R16/R19/R20/R21 and G4–G7 remain open/HOLD as applicable; no model or experiment authorization. Exact 200 membership needs explicit roster authority, not repeated screening.
+
+
+## December 9 — source identity and prior-work reconciliation
+
+**Scope:** bibliographic verification and existing-evidence reconciliation only. Do not infer full-text eligibility, new scientific acceptance, independent study identity or additional reading authorization. The earlier 61-report crosswalk is preserved as historical provenance. Its C-PLAN overlap is 51 (not 49); A 32, C-P 58. All 30 structured appraisal identifiers occur in all three provisional lists. The exact intended 200 remains unresolved.
+
+### Nine identity warnings: bounded resolution
+
+Inspected connector-extracted front matter of each existing PDF and corroborated metadata against linked publication records. Drive-reported SHA-256 fingerprints below are provider metadata, not independently recomputed from downloaded bytes. Three exactly match both historical and current hashes recorded in [original PDF reconciliation transfer](https://drive.google.com/file/d/10tlyyPrZc9VcnAr0lGezdjjltHg_DYSD/view), namely F028, F029, F042. F009 directly prints its recorded DOI. Seven report identities are corroborated at bibliographic level; F082 and F142 are identified alternate arXiv versions, not additional reports or proven identical publisher equations. Preserve version-sensitive holds, study-family review and scientific gates. Neither byte-equivalence for the six without historical hash comparator in this checked file nor independent full-text page verification is claimed.
+
+| F ID | Existing PDF and reported SHA-256 | Bibliographic evidence | Bounded disposition |
+|---|---|---|---|
+| F009 | [Drive PDF](https://drive.google.com/file/d/1P5WCqRrxlkg9sRayJVwhvPK_H8Dx-iNu/view); `f4b8aaff31343344a3f8213f6a23060f805ced86866cbd5e806fa39e6a3de3c2` | Own DOI printed in front matter; exact title/author match | Report ID corroborated; no historical byte comparator recovered |
+| F028 | [Drive PDF](https://drive.google.com/file/d/1lanRmcVJEx9j8VFIR2cruzDVaX4zapAi/view); `c11a72ab99786a123351bc67e6668ac9e074a1feb0aef387bcdb9de29d8444cc` | Affonso/Kezunovic, PMAPS 2018; [author publication list](https://kezunovic.engr.tamu.edu/conferences/) matches recorded DOI | Exact historical fingerprint match |
+| F029 | [Drive PDF](https://drive.google.com/file/d/1ylH3yNKnCb-fbg01iufLcdam2nObhaJ9/view); `5394196d76c2d70e05eb99dfa8732e9188bcc99f21ee617106106408eb690795` | Al-Kaoaz/Al-Yozbaky, AREJ 31(3), 1–15; [publisher](https://rengj.uomosul.edu.iq/index.php/rengj/article/view/64951) | Exact historical fingerprint match |
+| F040 | [Drive PDF](https://drive.google.com/file/d/1QjUTOS--QS_xX4qFKH-RUUokouWxaIkM/view); `5abd893be6851428963d6896f76dedfe9244a53e62980f9e8ae3f916741293d5` | Swift/Molinski/Lehn, IEEE TPD 16(2), 171; [publisher](https://ieeexplore.ieee.org/document/915478/) | Report ID corroborated; companion F041; no historical byte comparator recovered |
+| F041 | [Drive PDF](https://drive.google.com/file/d/1sM-xv9tqS7Yih_dsSzRpHyx7lryXfQbZ/view); `7d4b4722392460f882410849e4e48e21205e992172fd50baf77a2f43201fa03e` | Swift/Molinski/Bray/Menzies, IEEE TPD 16(2), 176; [bibliographic reference](https://doi.org/10.1109/61.915479), [independent citation](https://pmc.ncbi.nlm.nih.gov/articles/PMC10048119/) | Report ID corroborated; companion F040; no historical byte comparator recovered |
+| F042 | [Drive PDF](https://drive.google.com/file/d/1WAjDQCaYPEgTbn0mQm300K2IL-DNDQgI/view); `582def41f858b844a0c33e1ff379347e5b062de767dce4ab34da9be10f07580d` | Gong/Midlam-Mohler/Serra/Marano/Rizzoni; title printed later in extracted first-page reading order; [recorded DOI](https://doi.org/10.1109/energytech.2012.6304673) | Exact historical fingerprint match; potential study-family overlap with F013 |
+| F081 | [Drive PDF](https://drive.google.com/file/d/1229mF8W1kbBJYorTXCOqTxUC7ItdPgR7/view); `76a8e1de0f33a3753d26f1a4b69f787f3db77148ae73fbe1a8b1552fd028b1e9` | Affonso/Kezunovic; [TAMU publication record](https://scholars.library.tamu.edu/vivo/display/n409069SE) matches DOI | Report ID corroborated; possible related methodology to F028; no historical byte comparator recovered |
+| F082 | [Drive PDF](https://drive.google.com/file/d/1V3mw7f2hnR7-xPn2OCdrAmFaxnSvHHep/view); `8f1f206a7438e789db3a2a83e782616bb493a9830480dbafad6e2426ea9ff2e6` | arXiv:2401.04705v1; [arXiv related DOI](https://arxiv.org/abs/2401.04705) explicitly links journal DOI | Related version confirmed; equation/pagination equivalence HOLD; reserve unchanged |
+| F142 | [Drive PDF](https://drive.google.com/file/d/1NO-I8cbcjFfi5VNTIJMks9DeoIk3FcuR/view); `b578088bad591e7695693c8d4ae6f7f74c094fb3cad55fc58169b2c83d06d3e6` | [arXiv:2002.10521v1](https://arxiv.org/abs/2002.10521); Xu/Darve title/authors match [journal article](https://www.sciencedirect.com/science/article/pii/S0021999121008330) | Related version corroborated; exact final equation/pagination equivalence HOLD; no new charge |
+
+### 31 reports outside the combined 30-appraisal spreadsheet
+
+Exact normalized recorded-identifier joins to the [historical ledger](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/blob/3e92e34bbb830c8fff950bb0e9c3998526b2d1f7/docs/research/cee599/2026-12-01_G4_HISTORICAL_INVESTIGATION_LEDGER.csv) and [Zotero 150 candidate extraction](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/blob/3e92e34bbb830c8fff950bb0e9c3998526b2d1f7/docs/research/CEE599_Zotero150_G4_12Field_Candidate_Extraction_2026-11-19.csv). Historical FT records and [original-source prior-art matrix](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/blob/3e92e34bbb830c8fff950bb0e9c3998526b2d1f7/docs/research/CEE599_GAP_01_03_ADVERSARIAL_PRIOR_ART_TEST_2026-11-20.md) are different evidence levels. FT automated locator rows are not scientific acceptance; manual prior-source reading can exist in a separate record. F002=FT-005 and F007=FT-040 (correct mapping by DOI, not by the comparison notes in queue; possible shared study family).
+
+Recovered the [initial 20 claims](https://drive.google.com/file/d/16jgJ_qjBSXdNcfpD-HjlhzoiKXz92RPG/view), [batch 01 (28)](https://drive.google.com/file/d/1S02rsct_0i0xXLYXxsg70qODtjK2mJO4/view), [batch 02 (35)](https://drive.google.com/file/d/1BSqVPqvkdA2ikXSDIHATam8Clfr1Ndm0/view), [batch 03 (27)](https://drive.google.com/file/d/18gb2IF5KhtpLhdUfy0OHC_issiDVgmes/view) and [combined 110 claim objects](https://drive.google.com/file/d/19rD1apwT7TvqfKFff7OOXusfB6vR0KIu/view). 110 unique claim IDs; 110/110 exact parsed-object equality to the concatenated original four arrays; 15 report IDs in combined file; all status PROPOSED; 90 source SHA fields nonempty. [Seed provenance overlay](https://drive.google.com/file/d/1KpdU9X_wtVGJj14dLBIjoQ2jAcrVxmYJ/view) records separate corroboration/holds; do not overwrite original objects or add the overlay as extra claims. The other reported 94/11/10 namespaced claim sets have not been fully reconciled in this pass; no total 225 unique-claim assertion.
+
+Within the 31: 19 ledger links (17 documented, two reservations), 25 Zotero candidate-extraction links, 7 reports with 56 existing proposed claim objects in this particular 110-claim namespace. Counts overlap and are not additive. All 31 are now mapped to available existing record types: 17 documented; 2 reserved; 11 locator-only/retrieval-lead reports without ledger charge; 1 (F142) alternate-version method lead without charge or Zotero link in checked records. No conclusion that any report has never been read. For 14 budget exceptions across the 61, preserve accounting (2 reserved, 2 proposed slots, 10 not linked); no new charge or release.
+
+| Report | Existing ledger / scientific source | Zotero candidate row | Proposed claims in combined 110 | Action |
+|---|---|---|---:|---|
+| F002 | FT-005 | FT-005 | — | Reuse documented original-source/approved pilot evidence; reconcile missing claim linkage |
+| F007 | FT-040 | FT-040 | — | Reuse documented original-source/approved pilot evidence; reconcile missing claim linkage |
+| F009 | FT-038 | FT-038 | — | Reuse documented original-source/approved pilot evidence; reconcile missing claim linkage |
+| F013 | FT-006 | FT-006 | 5 | Reuse claim IDs and source anchors; qualify pending fields |
+| F019 | FT-128 | FT-128 | — | Reuse documented original-source/approved pilot evidence; reconcile missing claim linkage |
+| F023 | FT-119 | FT-119 | — | Reuse documented original-source/approved pilot evidence; reconcile missing claim linkage |
+| F032 | FT-134 | FT-134 | — | Reuse documented original-source/approved pilot evidence; reconcile missing claim linkage |
+| F033 | FT-140 | FT-140 | — | Reuse documented original-source/approved pilot evidence; reconcile missing claim linkage |
+| F034 | FT-008 | FT-008 | 8 | Reuse claim IDs and source anchors; qualify pending fields |
+| F036 | FT-096 | FT-096 | 6 | Reuse claim IDs and source anchors; qualify pending fields |
+| F037 | FT-009 | FT-009 | 8 | Reuse claim IDs and source anchors; qualify pending fields |
+| F039 | FT-057 | FT-057 | 12 | Reuse claim IDs and source anchors; qualify pending fields |
+| F040 | FT-049 | FT-049 | — | Reuse documented original-source/approved pilot evidence; reconcile missing claim linkage |
+| F041 | FT-050 | FT-050 | — | Reuse documented original-source/approved pilot evidence; reconcile missing claim linkage |
+| F049 | — | FT-016 | — | Reuse locator and queue lead; reconcile depth/budget before intensive appraisal |
+| F051 | — | FT-028 | — | Reuse locator and queue lead; reconcile depth/budget before intensive appraisal |
+| F066 | — | FT-047 | — | Reuse locator and queue lead; reconcile depth/budget before intensive appraisal |
+| F080 | SUPR-117 (12 approved extraction fields) | — | 9 | Reuse claim IDs and source anchors; qualify pending fields |
+| F081 | SUPR-036 (12 approved extraction fields) | — | — | Reuse documented original-source/approved pilot evidence; reconcile missing claim linkage |
+| F082 | External comparator (reserved) | — | — | Preserve reservation and version/depth boundary |
+| F083 | SUPR-240 (12 approved extraction fields) | — | 8 | Reuse claim IDs and source anchors; qualify pending fields |
+| F109 | — | FT-051 | — | Reuse locator and queue lead; reconcile depth/budget before intensive appraisal |
+| F135 | S01 (reserved) | — | — | Preserve reservation and version/depth boundary |
+| F140 | — | FT-035 | — | Reuse locator and queue lead; reconcile depth/budget before intensive appraisal |
+| F142 | — | — | — | Preserve alternate-version method lead; no charge |
+| F149 | — | FT-045 | — | Reuse locator and queue lead; reconcile depth/budget before intensive appraisal |
+| F153 | — | FT-012 | — | Reuse locator and queue lead; reconcile depth/budget before intensive appraisal |
+| F158 | — | FT-032 | — | Reuse locator and queue lead; reconcile depth/budget before intensive appraisal |
+| F160 | — | FT-030 | — | Reuse locator and queue lead; reconcile depth/budget before intensive appraisal |
+| F163 | — | FT-048 | — | Reuse locator and queue lead; reconcile depth/budget before intensive appraisal |
+| F170 | — | FT-015 | — | Reuse locator and queue lead; reconcile depth/budget before intensive appraisal |
+
+**Next scientific execution:** begin targeted G4/G5 qualification using the 17 documented reports outside the combined appraisal sheet and the 30 existing appraisals, resolving material source/version, study-family, contradiction and evidence-depth exceptions. Prioritize component and directional interface requirements rather than completing fields mechanically. F013/F042 and F002/F007 require family adjudication; F040/F041 are complementary reports and not two independent experimental confirmations; F028/F081 share authors and related methodology but distinct case settings, independence not certified. F082/F142 remain version-sensitive. Preserve researcher approval requirement, G2 provenance, G4–G7 and R07/R10/R14/R16/R19/R20/R21 holds. No new experiment, screening, model, retrieval campaign, intensive reading or ledger charge.
