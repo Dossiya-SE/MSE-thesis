@@ -1,7 +1,7 @@
 # Chapter 5 — Results
 
-**Canonical thesis title:** **Physics-Based Mathematical Engineering of Power–Transportation Interdependencies for Resilience**  
-**Title authority:** `../../project/CANONICAL_THESIS_TITLE_V1.md`
+**Canonical thesis title:** **Engineering of Power–Electrified Transportation Interdependencies for Resilience**  
+**Title authority:** `../../project/CANONICAL_THESIS_TITLE_V3.md`
 
 **Writing/inference authority:** `../00_governance/SCIENTIFIC_WRITING_AND_INFERENCE_STANDARD_V1.md`  
 **Experiment authority:** `../00_governance/MODEL_EXPERIMENT_VALIDATION_MATRIX.md`
@@ -16,16 +16,14 @@ Report outputs from frozen or explicitly exploratory experiments without interpr
 \boxed{\text{Chapter 4 experiment}\longleftrightarrow\text{Chapter 5 result}}
 ```
 
-Recommended sections:
+Recommended active sections (downstream, HOLD):
 
-1. H1 results — dynamic causal coupling;
-2. H2 results — information and organization;
-3. H3 results — viability/reachability incremental information;
-4. H4 results — intervention effectiveness, efficiency and sustainability consequences;
-5. H5 results — joint resilience–sustainability engineering decision;
-6. supporting interface-criticality results, if activated and qualified;
-7. optional adaptive/sequential transformation results, if separately activated;
-8. cross-hypothesis robustness and sensitivity.
+1. SO1 — qualified physical states, mechanisms and directional evidence.
+2. SO2 — necessary state-time representation, parameter/observation qualification and verified numerical results.
+3. SO3 — transition timing, propagation, service consequences and recovery; bounded sustainability when supported.
+4. Uncertainty, rival explanations and validity limits.
+
+Historical H1–H5 results retain their original labels and provenance, not active confirmatory status.
 
 ## Result reporting object
 
@@ -35,7 +33,7 @@ Recommended sections:
 \rightarrow\text{estimate/output}
 \rightarrow\text{uncertainty}
 \rightarrow\text{practical/decision threshold}
-\rightarrow\text{hypothesis status}
+\rightarrow\text{objective and evidence status}
 \rightarrow\text{validity domain}.
 }
 ```
@@ -68,7 +66,7 @@ Agreement is not automatically validation; disagreement must not be hidden and m
 
 ## Current state
 
-H1 confirmatory result sections remain blocked until row-level data retrieval/qualification and subsequent preregistered execution are authorized and completed. H2–H5 remain subject to their hypothesis-specific data, metric, accounting-boundary, VVUQ and preregistration gates.
+Current thermal results remain HOLD. Reuse archived results with exact dataset and validation boundaries; distinguish reproduced historical outputs, exploratory scenarios, observations and unresolved claims. No new experiments. [consolidated thesis audit, §§78–83](https://docs.google.com/document/d/1i2jCzpgZHJNZwjy1ajugNLX9KO0UlkGI6jhfDgF2CyU/edit).
 
 ## Exit gate
 

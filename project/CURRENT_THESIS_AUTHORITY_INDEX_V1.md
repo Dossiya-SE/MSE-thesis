@@ -11,6 +11,8 @@ Current execution is the [systematic scoping review](https://github.com/Dossiya-
 
 Select the simplest scientifically adequate method from the actual physical mechanism, evidence and SO1–SO3. Require a documented limitation, applicable assumptions and falsifiable comparator before adding complexity. No new model training, simulation, data acquisition or acceptance-gate closure during review. Prior exploratory results remain provenance. The approved title, objectives, physical scope, state-time definitions, resilience and two-pathway sustainability authorities are unchanged.
 
+Current evidence integration: [consolidated thesis audit, §§78–83](https://docs.google.com/document/d/1i2jCzpgZHJNZwjy1ajugNLX9KO0UlkGI6jhfDgF2CyU/edit); [October identity reconciliation](THERMAL_200_PAPER_EXECUTION_REGISTER_P14_P200_V1.md#december-8-identity-reconciliation--exact-doi-overlay); [component dossier](thermal_sos_functional_architecture/EIGHT_COMPONENT_PHYSICS_AND_DIRECTIONAL_INTERFACE_RESEARCH_DOSSIER_V1.md#december-8-evidence-qualification-supplement-review-only); [five-foundation crosswalk](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/commit/ee681d85efedbd4748403132ad00cf40a5457a18). Five supplementary foundations retained, nine archived. No new methods or proof-repair programme. Current corpus membership, full-text qualification and scientific gates remain unresolved.
+
 ## AI / agent entry point
 
 Any AI or autonomous agent working on the active thesis should first load:

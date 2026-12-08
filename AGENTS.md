@@ -1,3 +1,11 @@
+## Current execution checkpoint — 8 December 2026
+
+Active work is the existing systematic scoping review and evidence synthesis only. Preserve the approved eight-component investigation roster, official title, frozen General Objective and SO1–SO3, Conceptual V5, Mathematical V3, physical boundaries, state-time, service resilience and two-pathway sustainability definitions. Final narrowed thesis research questions and hypotheses remain OPEN; review RQ1–RQ5 are not an amendment to them. Do not restart screening, component selection or historical seven-objective research. No new modeling, experiments, estimation, data acquisition or gate release without authorization.
+
+The current [authority index](project/CURRENT_THESIS_AUTHORITY_INDEX_V1.md) and [active execution register](project/governance/THERMAL_RESEARCH_EXECUTION_REGISTER_V1.md) take precedence over conflicting historical instructions below. The 40-to-8 protocol remains a reasoning reference, not authorization to repeat selection; approved roster controls. Historical Chapter-I V3 / RQ–SO–H V4 rules apply only to historical materials. Active title V3 and thermal scope V4 control. Existing evidence reuse and review-only phase outrank old experiment routing.
+
+---
+
 ## Canva-ready illustrative-image and individual-asset instruction — 2026-10-13
 All research, slide, image-generation, diagram and infographic agents working on Deck3 must read `.github/skills/deck3/references/DECK3_INDIVIDUAL_CANVA_READY_ILLUSTRATION_PROTOCOL_V1.md` whenever the user says "illustrative image" or "illustrative infographic". Those expressions are synonymous for a scientifically purposeful **standalone figure to insert in a slide**, never an entire rendered slide. For N images, create N independently designed/exported files, each matching the authorized slide's main message and three real supporting bullets. Research and inspect online visual exemplars and source rights before each asset; use an original illustration unless reuse is licensed; preserve authentic object appearance, ASU/Deck3 palette and white-surface policy, source-correct math/physics, evidence-qualified arrows, editability limits and per-asset QA. This instruction does not alter canonical science, approved deck wording or existing asset approval state.
 

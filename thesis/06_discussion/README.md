@@ -1,10 +1,10 @@
 # Chapter 6 — Discussion and Sustainable Engineering Implications
 
-**Canonical thesis title:** **Physics-Based Mathematical Engineering of Power–Transportation Interdependencies for Resilience**  
-**Title authority:** `../../project/CANONICAL_THESIS_TITLE_V1.md`
+**Canonical thesis title:** **Engineering of Power–Electrified Transportation Interdependencies for Resilience**  
+**Title authority:** `../../project/CANONICAL_THESIS_TITLE_V3.md`
 
 **Writing/inference authority:** `../00_governance/SCIENTIFIC_WRITING_AND_INFERENCE_STANDARD_V1.md`  
-**RQ–SO–H authority:** `../../project/CANONICAL_RQ_SO_HYPOTHESES_V3.md`
+**Objective authority:** `../../project/CANONICAL_THERMAL_INTERDEPENDENCY_RESEARCH_OBJECTIVES_V1.md`; final thesis RQ/H remain OPEN.
 
 ## Purpose
 
@@ -25,21 +25,15 @@ Interpret validated results against theory, rival explanations, infrastructure p
 \end{aligned}}
 ```
 
-## Recommended sections
+## Recommended sections — downstream HOLD
 
-1. summary of H1–H5 outcomes;
-2. mechanistic interpretation;
-3. comparison with prior literature;
-4. implications for infrastructure-system representation;
-5. implications for observation, information, organization and feasible control;
-6. implications for viability, reachability, probability and conventional resilience assessment;
-7. intervention effectiveness and resource-efficiency implications;
-8. sustainability synergies, trade-offs and burden shifting;
-9. joint resilience–sustainability engineering decision implications;
-10. transferability and generalization limits;
-11. assumption sensitivity and rival explanations;
-12. limitations;
-13. unresolved uncertainty and research needs.
+1. SO1 — physical mechanisms, directional evidence and rival explanations.
+2. SO2 — model adequacy, identifiability, uncertainty and validity boundaries.
+3. SO3 — critical times, propagation, required electricity and mobility service, recovery.
+4. Service resilience under the canonical definition and bounded two-pathway sustainability assessment.
+5. Limits, contradictions, transferability and concrete future work.
+
+Preserve prior H1–H5 interpretations as historical records only. No current outcome or intervention superiority inferred.
 
 ## Assumption-dependence rule
 

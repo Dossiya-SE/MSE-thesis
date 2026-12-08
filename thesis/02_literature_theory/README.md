@@ -12,6 +12,14 @@ The [1 December systematic scoping review directive](https://github.com/Dossiya-
 
 Use the [existing component/interface matrix](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/blob/3e92e34bbb830c8fff950bb0e9c3998526b2d1f7/docs/research/CEE599_NINE_PAPER_EIGHT_COMPONENT_INTERFACE_MATRIX_2026-11-20.md) and [adversarial prior-art test](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/blob/3e92e34bbb830c8fff950bb0e9c3998526b2d1f7/docs/research/CEE599_GAP_01_03_ADVERSARIAL_PRIOR_ART_TEST_2026-11-20.md) as traceable provisional synthesis, not as final eligibility or confirmed novelty. The October records below are historical/reusable evidence where compatible with the current scope.
 
+## December evidence reuse and synthesis checkpoint
+
+- [October-to-December DOI overlay](../../project/THERMAL_200_PAPER_EXECUTION_REGISTER_P14_P200_V1.md#december-8-identity-reconciliation--exact-doi-overlay): 6 exact matches among 77, including 5 F identifiers; 71 unresolved matches. No new master or eligibility decisions.
+- [Eight-component dossier supplement](../../project/thermal_sos_functional_architecture/EIGHT_COMPONENT_PHYSICS_AND_DIRECTIONAL_INTERFACE_RESEARCH_DOSSIER_V1.md#december-8-evidence-qualification-supplement-review-only): component-by-component evidence boundaries, source anchors and unresolved mechanisms.
+- [consolidated thesis audit, §§78–83](https://docs.google.com/document/d/1i2jCzpgZHJNZwjy1ajugNLX9KO0UlkGI6jhfDgF2CyU/edit); [five-foundation crosswalk](https://github.com/Dossiya-SE/infrastructure-interface-resilience-review/commit/ee681d85efedbd4748403132ad00cf40a5457a18). The five retained mathematical references support necessary estimation, identifiability, stability, error and conservation principles, not automatic method adoption.
+
+Synthesis order: physical evidence and direction (SO1), qualified mathematical requirements (SO2), service consequences and recovery (SO3). Preserve measured/model-derived/simulated distinctions, rival evidence and existing accounting. R07/R10/R14/R16/R19/R20/R21 remain HOLD. No corpus-wide absence claim or final gap certification. Current chapter is ACTIVE, not complete.
+
 ## Historical evidence register
 
 - **[Stage-1 Evidence and Ontology Register v2 — FINAL](../../project/stage1_v2/Stage1_Evidence_and_Ontology_Register_v2_FINAL.md)** — historical September Stage-1 literature-to-ontology record; defines the semantic entity object, core relation object, secondary metadata, controlled evidence statuses, six G1 gates, and Stage-1/Stage-2 boundary.

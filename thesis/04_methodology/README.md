@@ -1,9 +1,15 @@
 # Chapter 4 — Methodology and Experimental Design
 
-**Thesis title:** **Physics-Based Mathematical Engineering of Power–Electrified Transportation Interdependencies for Resilience**  
-**Current-scope authority:** [`../../project/CANONICAL_EXTREME_HEAT_STATE_TIME_SCOPE_AMENDMENT_V1.md`](../../project/CANONICAL_EXTREME_HEAT_STATE_TIME_SCOPE_AMENDMENT_V1.md)  
+**Thesis title:** **Engineering of Power–Electrified Transportation Interdependencies for Resilience**  
+**Current-scope authority:** [`../../project/CANONICAL_EXTREME_HEAT_THERMAL_INTERDEPENDENCY_STATE_TIME_SCOPE_AMENDMENT_V4.md`](../../project/CANONICAL_EXTREME_HEAT_THERMAL_INTERDEPENDENCY_STATE_TIME_SCOPE_AMENDMENT_V4.md)  
 **Status:** CURRENT WORKING METHODOLOGY  
 **Date:** 2026-10-06
+
+## Current execution checkpoint — 8 December 2026
+
+Active work is the existing systematic scoping review and evidence synthesis only. Preserve the approved eight-component investigation roster, official title, frozen General Objective and SO1–SO3, Conceptual V5, Mathematical V3, physical boundaries, state-time, service resilience and two-pathway sustainability definitions. Final narrowed thesis research questions and hypotheses remain OPEN; review RQ1–RQ5 are not an amendment to them. Do not restart screening, component selection or historical seven-objective research. No new modeling, experiments, estimation, data acquisition or gate release without authorization.
+
+The methodology below is candidate downstream work. Review and equation qualification do not authorize simulation, training or experiments. The approved component roster is retained; case/domain and model admission remain open.
 
 ## Purpose
 
