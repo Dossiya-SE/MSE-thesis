@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PREDICATES = ("C_geo", "C_road", "C_interface", "C_hazard", "C_computable")
-FEATURES = ("N_P", "N_T", "N_I", "P_max", "L_T", "R_T", "E_H")
+FEATURES = ("N_P", "N_T", "N_I", "P_0", "L_T", "R_T", "E_H")
 FIELDS = ("feeder_id",) + PREDICATES + FEATURES
 
 
@@ -47,7 +47,7 @@ def _write_extraction_audit(path: Path, ids: list[str], eligible: int = 2, missi
             )
         }
     doc = {
-        "specification": "FEEDER_FEATURE_SPECIFICATION_V1.md",
+        "specification": "FEEDER_FEATURE_SPECIFICATION_V1_1.md",
         "upstream_commit": "6aff1cac48869ccfa0183643979f5f04b04e1124",
         "source_gates": {"database": {"ok": True}, "sumo": {"ok": True}},
         "feeder_count": 61,

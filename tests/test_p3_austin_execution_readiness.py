@@ -1,7 +1,9 @@
 import json
+
+import pytest
 from pathlib import Path
 
-from methods.austin_case.admissibility import load_contract
+from methods.austin_case.admissibility import AustinAdmissibilityError, load_contract
 from methods.austin_case.p3_execution_readiness import (
     build_readiness,
     experiment_object_readiness,
@@ -55,6 +57,32 @@ def test_case_admissibility_cannot_authorize_experiment_execution(tmp_path):
     contract["selection"] = dict(contract["selection"])
     contract["selection"]["candidate_is_frozen"] = True
     contract["gates"] = {key: "PASS" for key in contract["gates"]}
+
+    # A declaration of PASS alone is invalid. Keep the production gate fail-closed.
+    with pytest.raises(AustinAdmissibilityError):
+        build_readiness(contract, registry, tmp_path, _repo_readiness())
+
+    # Synthetic in-memory positive-control fixture only: satisfy every
+    # prerequisite of the existing v3 validator, without changing source data,
+    # repository gate states, or any actual case-admission decision.
+    families = {item["id"]: item for item in contract["required_data_families"]}
+    for key in ("boundary", "power", "road", "signals", "flood"):
+        families[key]["source_qualified"] = True
+        families[key]["spatial_overlap_verified"] = True
+    families["power"]["raw_materialized"] = True
+    families["road"]["network_qa_pass"] = True
+    families["signals"]["synthetic_power_mapping_verified"] = True
+    families["traffic_radar"]["spatial_overlap_verified"] = True
+    families["traffic_radar"]["chronological_or_event_split_frozen"] = True
+    families["radar_sensor_locations"]["2018_observation_join_verified"] = True
+    derived = {item["id"]: item for item in contract["derived_objects"]}
+    for key in ("repair_access", "p_to_t_signal_power_mapping",
+                "traffic_signals_retrospective_2018"):
+        derived[key]["computable"] = True
+    for key in ("G_time", "signal_retrospective_extraction",
+                "radar_2018_observation_join", "flood_asset_intersection"):
+        contract["temporal_evidence"][key] = "PASS"
+    contract["status"] = "ADMISSIBLE_FROZEN"
 
     result = build_readiness(contract, registry, tmp_path, _repo_readiness())
     assert result["case_admissibility_status"] == "PASS"
