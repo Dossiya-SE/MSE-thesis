@@ -1,0 +1,213 @@
+{
+  "hashes": {
+    "data": "6aa7384867aace7b697b9e17778decbbdbde280db1fd7983faee08c259b19e51",
+    "verification": "8036b4f7b24b2112ee9abf6aa7b099757c8b29ed54bbf19fc44d1f489d55d952",
+    "windows": "199990e671d75301662b3a54ab75695d1f93a917635b13ed36423d8b3c4405c7"
+  },
+  "source_DOIs": [
+    "10.1109/TPWRD.2007.905555",
+    "10.1109/TPWRD.2007.905576"
+  ],
+  "n_train": 6012,
+  "n_holdout": 2576,
+  "n_windows": 106,
+  "frozen_tau_d_g": [
+    10.982527246884603,
+    13.480627836303249,
+    0.4746796002165402
+  ],
+  "Iref_A": 22.25875,
+  "alpha": 0.9129686616490696,
+  "affine_beta": [
+    0.08703133835093035,
+    0.04131200089473006,
+    1.1732370824042782
+  ],
+  "rank": 3,
+  "raw_singular_values": [
+    1145.750272791999,
+    150.80958506207185,
+    10.891144557931177
+  ],
+  "raw_condition_X": 105.2001712673658,
+  "raw_condition_gram": 11067.076034683098,
+  "standardized_singular_values": [
+    91.34069937512983,
+    77.53708789992051,
+    60.670228594114995
+  ],
+  "standardized_condition_X": 1.5055275295928234,
+  "standardized_condition_gram": 2.26661314236187,
+  "predictor_means": [
+    -14.426918457360898,
+    2.0635224132868646
+  ],
+  "predictor_population_sd": [
+    2.1211830848589117,
+    2.0647374344036855
+  ],
+  "predictor_correlation": -0.3877450702491414,
+  "VIF": {
+    "ambient_minus_top": 1.176950007747251,
+    "normalized_current_squared": 1.176950007747251
+  },
+  "studentized_training": {
+    "formula": "e / (sqrt(SSE/(n-p))*sqrt(1-h_ii)); archived coefficients; descriptive only",
+    "sigma_C": 0.28776129418135826,
+    "leverage_sum": 3.0,
+    "max_leverage": 0.00501334400135974,
+    "min": -8.534028032781583,
+    "max": 4.2805362098777815,
+    "count_abs_gt_2": 322,
+    "count_abs_gt_3": 95,
+    "quantiles_01_05_50_95_99": [
+      -3.3022480618311847,
+      -1.5431683386995294,
+      0.017750745616577267,
+      1.5427272542476353,
+      2.305018582357608
+    ]
+  },
+  "binned_diagnostics": {
+    "train_fitted_C": {
+      "pearson": 0.015579102372175403,
+      "min_bin_mean": -0.15384231844078072,
+      "max_bin_mean": 0.12633040089014616,
+      "min_bin_sd": 0.8213918717991169,
+      "max_bin_sd": 1.2074910498912945
+    },
+    "train_ambient_minus_top_C": {
+      "pearson": -5.658936949815765e-05,
+      "min_bin_mean": -0.1884136575920017,
+      "max_bin_mean": 0.19356274558967776,
+      "min_bin_sd": 0.7806178265156951,
+      "max_bin_sd": 1.2324198429730204
+    },
+    "train_q": {
+      "pearson": 4.956561065470702e-05,
+      "min_bin_mean": -0.1356780663999372,
+      "max_bin_mean": 0.17263137286604696,
+      "min_bin_sd": 0.8046234070017244,
+      "max_bin_sd": 1.1767895236035826
+    },
+    "holdout_fitted_C": {
+      "pearson": 0.00251559809354205,
+      "min_bin_mean": -0.04928922700880989,
+      "max_bin_mean": 0.014865446203796427,
+      "min_bin_sd": 0.1758666456479078,
+      "max_bin_sd": 0.24864689196394038
+    },
+    "holdout_ambient_minus_top_C": {
+      "pearson": -0.16440548801401625,
+      "min_bin_mean": -0.07025277799651118,
+      "max_bin_mean": 0.04785470951516687,
+      "min_bin_sd": 0.1491622885717673,
+      "max_bin_sd": 0.30460134746275863
+    },
+    "holdout_q": {
+      "pearson": 0.02301700777036531,
+      "min_bin_mean": -0.03870204829266097,
+      "max_bin_mean": 0.015064640768558048,
+      "min_bin_sd": 0.1791258026121417,
+      "max_bin_sd": 0.2505630946935454
+    }
+  },
+  "errors": {
+    "train_1h": {
+      "n": 6012,
+      "mean_obs_minus_pred_C": 1.6744602481394493e-10,
+      "rmse_C": 0.2876894884923598,
+      "mae_C": 0.1988742799813487,
+      "min_C": -2.4554827037443125,
+      "max_C": 1.2316142928993585,
+      "abs_q95_C": 0.5905745423861402,
+      "abs_q99_C": 0.9738420278607943,
+      "within_0p5_C_fraction": 0.924983366600133,
+      "within_1_C_fraction": 0.9911842980705257
+    },
+    "holdout_1h": {
+      "n": 2576,
+      "mean_obs_minus_pred_C": -0.010816143080647224,
+      "rmse_C": 0.21652866056215458,
+      "mae_C": 0.14985387016541224,
+      "min_C": -1.9014740993318746,
+      "max_C": 1.516939102322727,
+      "abs_q95_C": 0.39792700192915564,
+      "abs_q99_C": 0.77916250208097,
+      "within_0p5_C_fraction": 0.9716614906832298,
+      "within_1_C_fraction": 0.9957298136645962
+    },
+    "holdout_24h_terminal": {
+      "n": 106,
+      "mean_obs_minus_pred_C": 0.03878578697769143,
+      "rmse_C": 0.8657161637700469,
+      "mae_C": 0.7117124479061333,
+      "min_C": -2.2855424374211992,
+      "max_C": 1.742396122614192,
+      "abs_q95_C": 1.569675875447512,
+      "abs_q99_C": 2.171372741055232,
+      "within_0p5_C_fraction": 0.4056603773584906,
+      "within_1_C_fraction": 0.7452830188679245
+    },
+    "holdout_24h_peak": {
+      "n": 106,
+      "mean_obs_minus_pred_C": -0.08607379870773497,
+      "rmse_C": 0.5295882720329473,
+      "mae_C": 0.3792866433163774,
+      "min_C": -1.525142573911225,
+      "max_C": 1.5856424584664772,
+      "abs_q95_C": 1.2069303101133997,
+      "abs_q99_C": 1.5138196777964632,
+      "within_0p5_C_fraction": 0.7169811320754716,
+      "within_1_C_fraction": 0.9056603773584906
+    },
+    "persistence_1h": {
+      "n": 2576,
+      "mean_obs_minus_pred_C": -0.005787072981366459,
+      "rmse_C": 0.2516987404106104,
+      "mae_C": 0.14498090916149067,
+      "min_C": -1.975002,
+      "max_C": 1.8574999999999982,
+      "abs_q95_C": 0.5549999999999997,
+      "abs_q99_C": 0.7999999999999998,
+      "within_0p5_C_fraction": 0.921583850931677,
+      "within_1_C_fraction": 0.9949534161490683
+    },
+    "persistence_24h_terminal": {
+      "n": 106,
+      "mean_obs_minus_pred_C": -0.09504716981132078,
+      "rmse_C": 1.9965098606103984,
+      "mae_C": 1.4611792358490567,
+      "min_C": -6.25,
+      "max_C": 8.507499999999999,
+      "abs_q95_C": 4.048749750000001,
+      "abs_q99_C": 6.181250000000004,
+      "within_0p5_C_fraction": 0.22641509433962265,
+      "within_1_C_fraction": 0.44339622641509435
+    },
+    "persistence_24h_peak": {
+      "n": 106,
+      "mean_obs_minus_pred_C": 0.9257546650943396,
+      "rmse_C": 1.519537937403289,
+      "mae_C": 0.9257546650943396,
+      "min_C": 0.0,
+      "max_C": 8.507499999999999,
+      "abs_q95_C": 3.229375,
+      "abs_q99_C": 4.129249950000002,
+      "within_0p5_C_fraction": 0.4339622641509434,
+      "within_1_C_fraction": 0.6415094339622641
+    }
+  },
+  "new_calibrations": 0,
+  "new_bootstrap_refits": 0,
+  "new_multistep_simulations": 0,
+  "limitations": [
+    "Internal studentization is a descriptive fixed-coefficient scale, not iid t inference; lagged measured output and serial dependence remain.",
+    "Standardization is for conditioning diagnostics only; VIF excludes intercept.",
+    "Binned residual summaries can conceal finer structure; no independent physical validation or calibrated predictive intervals.",
+    "Error duration curves lose chronology; use V3 ACF for serial dependence.",
+    "Measured future inputs used in hindcast; counterfactual structural error unresolved."
+  ],
+  "python": "3.13.5",
+  "numpy": "2.3.5"
+}
