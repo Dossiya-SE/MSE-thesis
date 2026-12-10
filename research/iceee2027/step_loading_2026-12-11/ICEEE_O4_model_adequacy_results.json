@@ -1,0 +1,572 @@
+{
+  "source_sha256": "42a07463c62d39f61697bb051fa1b56dce7d25ffe4fe9d5c30ea2997f70daf90",
+  "baseline_reproduced": true,
+  "nominal_parameters": [
+    10.313032917466687,
+    14.151505400363082,
+    36.62648368909554
+  ],
+  "late_parameters": [
+    10.391801350996799,
+    15.709982992177624,
+    26.26315953207724
+  ],
+  "nominal_minute": 6460,
+  "late_minute": 6630,
+  "O4_global_initial_prediction_C": 5.143461252277644,
+  "O4_observed_initial_C": 4.2,
+  "instant_nominal_reset_derivative_C_per_h": 1.1976598445103313,
+  "phase_metrics": {
+    "pre-O4 6h": {
+      "nominal_global": {
+        "n": 360,
+        "rmse": 0.44565703532899004,
+        "bias": 0.2619409606014238,
+        "mae": 0.35577838270332196,
+        "max_abs": 0.9971842639316515
+      },
+      "late_global": {
+        "n": 360,
+        "rmse": 0.46215437580643226,
+        "bias": 0.2912983190366055,
+        "mae": 0.3690322397834236,
+        "max_abs": 1.0237592839312146
+      }
+    },
+    "O4 first hour": {
+      "nominal_global": {
+        "n": 60,
+        "rmse": 1.5759074205421268,
+        "bias": 1.5443088599778605,
+        "mae": 1.5443088599778605,
+        "max_abs": 2.045631197894327
+      },
+      "late_global": {
+        "n": 60,
+        "rmse": 0.9198466295003399,
+        "bias": 0.9170423705973457,
+        "mae": 0.9170423705973457,
+        "max_abs": 1.0654940715423038
+      },
+      "nominal_reset": {
+        "n": 60,
+        "rmse": 0.728181019721532,
+        "bias": 0.6444187924867076,
+        "mae": 0.6444187924867076,
+        "max_abs": 1.187972109326572
+      },
+      "timing_only_reset": {
+        "n": 60,
+        "rmse": 0.05073839674772106,
+        "bias": -0.009129888307237414,
+        "mae": 0.04212817698810071,
+        "max_abs": 0.0990227515349913
+      },
+      "late_refit_reset": {
+        "n": 60,
+        "rmse": 0.05027618416058857,
+        "bias": -0.008425827082292307,
+        "mae": 0.04177418667253132,
+        "max_abs": 0.09758078219230626
+      },
+      "unenergised_reset": {
+        "n": 60,
+        "rmse": 0.05073839674772106,
+        "bias": -0.009129888307237414,
+        "mae": 0.04212817698810071,
+        "max_abs": 0.0990227515349913
+      }
+    },
+    "O4 hours 1-3": {
+      "nominal_global": {
+        "n": 120,
+        "rmse": 2.946103569864906,
+        "bias": 2.9098775986725496,
+        "mae": 2.9098775986725496,
+        "max_abs": 3.7195856062594057
+      },
+      "late_global": {
+        "n": 120,
+        "rmse": 0.512452089053442,
+        "bias": 0.4781792530577906,
+        "mae": 0.4781792530577906,
+        "max_abs": 0.7798365993730476
+      },
+      "nominal_reset": {
+        "n": 120,
+        "rmse": 2.1896978450549014,
+        "bias": 2.13088590104339,
+        "mae": 2.13088590104339,
+        "max_abs": 3.0119753945311283
+      },
+      "timing_only_reset": {
+        "n": 120,
+        "rmse": 0.35729051916727417,
+        "bias": -0.32755285056619526,
+        "mae": 0.32755285056619526,
+        "max_abs": 0.5983694363955232
+      },
+      "late_refit_reset": {
+        "n": 120,
+        "rmse": 0.353268310403181,
+        "bias": -0.3238236933781992,
+        "mae": 0.3238236933781992,
+        "max_abs": 0.59439021164081
+      },
+      "unenergised_reset": {
+        "n": 120,
+        "rmse": 0.36973766806032915,
+        "bias": -0.33608535525827576,
+        "mae": 0.33608535525827576,
+        "max_abs": 0.6290364187409052
+      }
+    },
+    "O4 hours 3-6": {
+      "nominal_global": {
+        "n": 179,
+        "rmse": 2.782859732943668,
+        "bias": 2.75471343031106,
+        "mae": 2.75471343031106,
+        "max_abs": 3.58229288645958
+      },
+      "late_global": {
+        "n": 179,
+        "rmse": 0.15872364080132856,
+        "bias": 0.08325865082418525,
+        "mae": 0.13122766055922605,
+        "max_abs": 0.35121054630978854
+      },
+      "nominal_reset": {
+        "n": 179,
+        "rmse": 2.169763185046875,
+        "bias": 2.141851144371169,
+        "mae": 2.141851144371169,
+        "max_abs": 2.8803774027736075
+      },
+      "timing_only_reset": {
+        "n": 179,
+        "rmse": 0.779962079431825,
+        "bias": -0.7646819920730916,
+        "mae": 0.7646819920730916,
+        "max_abs": 1.1394498343148731
+      },
+      "late_refit_reset": {
+        "n": 179,
+        "rmse": 0.5653794457569833,
+        "bias": -0.548846451618887,
+        "mae": 0.548846451618887,
+        "max_abs": 0.8719640849666344
+      },
+      "unenergised_reset": {
+        "n": 179,
+        "rmse": 3.02345614693875,
+        "bias": -2.8169884965666725,
+        "mae": 2.8169884965666725,
+        "max_abs": 4.693528870379602
+      }
+    },
+    "O4 hours 6-12": {
+      "nominal_global": {
+        "n": 360,
+        "rmse": 1.0946164996662133,
+        "bias": 0.8595311866316552,
+        "mae": 0.869521818344661,
+        "max_abs": 2.2977514632363123
+      },
+      "late_global": {
+        "n": 360,
+        "rmse": 0.45773940196764296,
+        "bias": -0.36905823179169867,
+        "mae": 0.39436828914763566,
+        "max_abs": 1.3535615239288603
+      },
+      "nominal_reset": {
+        "n": 360,
+        "rmse": 0.7665608531788028,
+        "bias": 0.45941910634205085,
+        "mae": 0.5708030461385716,
+        "max_abs": 1.788870838111822
+      },
+      "timing_only_reset": {
+        "n": 360,
+        "rmse": 1.4745127822559783,
+        "bias": -1.4381344653708465,
+        "mae": 1.4381344653708465,
+        "max_abs": 2.4121160283510257
+      },
+      "late_refit_reset": {
+        "n": 360,
+        "rmse": 0.8149905369732335,
+        "bias": -0.7830364249301723,
+        "mae": 0.7830364249301723,
+        "max_abs": 1.7775267867896716
+      },
+      "unenergised_reset": {
+        "n": 360,
+        "rmse": 7.855384383597956,
+        "bias": -7.690580401437225,
+        "mae": 7.690580401437225,
+        "max_abs": 10.288640262326648
+      }
+    },
+    "O4 after 12h": {
+      "nominal_global": {
+        "n": 760,
+        "rmse": 0.2923676724511283,
+        "bias": -0.10521352770110715,
+        "mae": 0.2221270053642048,
+        "max_abs": 1.098208541437712
+      },
+      "late_global": {
+        "n": 760,
+        "rmse": 0.49139510377279016,
+        "bias": 0.24616557570204747,
+        "mae": 0.4045049510594092,
+        "max_abs": 1.071642733947476
+      },
+      "nominal_reset": {
+        "n": 760,
+        "rmse": 0.38002668346823926,
+        "bias": -0.27503720007340976,
+        "mae": 0.3033428543748215,
+        "max_abs": 1.2372125462923993
+      },
+      "timing_only_reset": {
+        "n": 760,
+        "rmse": 1.1426882115323367,
+        "bias": -1.0804353171165904,
+        "mae": 1.0804353171165904,
+        "max_abs": 2.2556199567184443
+      },
+      "late_refit_reset": {
+        "n": 760,
+        "rmse": 0.48029330237237244,
+        "bias": 0.06937347019668873,
+        "mae": 0.39903790541618417,
+        "max_abs": 1.3748605397620945
+      },
+      "unenergised_reset": {
+        "n": 760,
+        "rmse": 11.916919743233274,
+        "bias": -11.879261924219659,
+        "mae": 11.879261924219659,
+        "max_abs": 13.384544508216727
+      }
+    },
+    "O5 loaded": {
+      "nominal_global": {
+        "n": 2879,
+        "rmse": 1.1424598989499093,
+        "bias": 0.6002800661745991,
+        "mae": 0.8708253621761661,
+        "max_abs": 2.8376339575020353
+      },
+      "late_global": {
+        "n": 2879,
+        "rmse": 1.0195223358948577,
+        "bias": 0.6341515552705026,
+        "mae": 0.7859845678766553,
+        "max_abs": 2.4503666687987575
+      }
+    },
+    "O6 cooling": {
+      "nominal_global": {
+        "n": 2408,
+        "rmse": 1.078132527757519,
+        "bias": 0.19664407884040094,
+        "mae": 0.8908111542344301,
+        "max_abs": 2.789219573502745
+      },
+      "late_global": {
+        "n": 2408,
+        "rmse": 1.0768184013945232,
+        "bias": 0.24736277432575624,
+        "mae": 0.9095880080791924,
+        "max_abs": 2.724803784996368
+      }
+    }
+  },
+  "O4_reset_metrics": {
+    "nominal_reset": {
+      "n": 1478,
+      "rmse": 1.0947031406713963,
+      "bias": 0.4290428936022973,
+      "mae": 0.7535808230389707,
+      "max_abs": 3.0119753945311283
+    },
+    "timing_only_reset": {
+      "n": 1478,
+      "rmse": 1.1336391463529678,
+      "bias": -1.025434005743961,
+      "mae": 1.0267735844454848,
+      "max_abs": 2.4121160283510257
+    },
+    "late_refit_reset": {
+      "n": 1478,
+      "rmse": 0.5738900794134888,
+      "bias": -0.24815776948273402,
+      "mae": 0.4903726186310409,
+      "max_abs": 1.7775267867896716
+    },
+    "unenergised_reset": {
+      "n": 1478,
+      "rmse": 9.443129914700515,
+      "bias": -8.350451274519084,
+      "mae": 8.351790853220608,
+      "max_abs": 13.384544508216727
+    }
+  },
+  "samples": [
+    {
+      "elapsed_h": 0,
+      "minute": 6460,
+      "time": "4 days 11:40:00",
+      "measured_medians": {
+        "Clamp press [MPa]": 3.2,
+        "Top oil [\u00b0C]": 4.2,
+        "Ambient [\u00b0C]": 2.4,
+        "Bottom oil [\u00b0C]": 4.0,
+        "Radiator in [\u00b0C]": 5.4,
+        "Radiator out [\u00b0C]": 7.8,
+        "Hot-spot LV [\u00b0C]": 5.9,
+        "Hot-spot HV [\u00b0C]": 5.9,
+        "Mid-spot LV [\u00b0C]": 4.4,
+        "Mid-spot HV [\u00b0C]": 4.3
+      },
+      "top_oil_instant": 4.2,
+      "nominal_reset": 4.2,
+      "timing_only_reset": 4.2,
+      "late_refit_reset": 4.2,
+      "off_reset": 4.2,
+      "nominal_global": 5.143461252277644
+    },
+    {
+      "elapsed_h": 0.5,
+      "minute": 6490,
+      "time": "4 days 12:10:00",
+      "measured_medians": {
+        "Clamp press [MPa]": 3.1,
+        "Top oil [\u00b0C]": 4.1,
+        "Ambient [\u00b0C]": 2.1,
+        "Bottom oil [\u00b0C]": 3.9,
+        "Radiator in [\u00b0C]": 5.4,
+        "Radiator out [\u00b0C]": 7.8,
+        "Hot-spot LV [\u00b0C]": 5.9,
+        "Hot-spot HV [\u00b0C]": 5.9,
+        "Mid-spot LV [\u00b0C]": 4.4,
+        "Mid-spot HV [\u00b0C]": 4.3
+      },
+      "top_oil_instant": 4.1,
+      "nominal_reset": 4.774378020146711,
+      "timing_only_reset": 4.104646146291378,
+      "late_refit_reset": 4.1053522015492705,
+      "off_reset": 4.104646146291378,
+      "nominal_global": 5.67318917658497
+    },
+    {
+      "elapsed_h": 1,
+      "minute": 6520,
+      "time": "4 days 12:40:00",
+      "measured_medians": {
+        "Clamp press [MPa]": 3.0,
+        "Top oil [\u00b0C]": 4.1,
+        "Ambient [\u00b0C]": 1.8,
+        "Bottom oil [\u00b0C]": 3.9,
+        "Radiator in [\u00b0C]": 5.3,
+        "Radiator out [\u00b0C]": 7.8,
+        "Hot-spot LV [\u00b0C]": 5.8,
+        "Hot-spot HV [\u00b0C]": 5.8,
+        "Mid-spot LV [\u00b0C]": 4.4,
+        "Mid-spot HV [\u00b0C]": 4.3
+      },
+      "top_oil_instant": 4.1,
+      "nominal_reset": 5.305191294450195,
+      "timing_only_reset": 3.9974231699377665,
+      "late_refit_reset": 3.998889746294528,
+      "off_reset": 3.9974231699377665,
+      "nominal_global": 6.161465458320296
+    },
+    {
+      "elapsed_h": 2,
+      "minute": 6580,
+      "time": "4 days 13:40:00",
+      "measured_medians": {
+        "Clamp press [MPa]": 2.9,
+        "Top oil [\u00b0C]": 4.1,
+        "Ambient [\u00b0C]": 1.6,
+        "Bottom oil [\u00b0C]": 3.9,
+        "Radiator in [\u00b0C]": 5.3,
+        "Radiator out [\u00b0C]": 8.3,
+        "Hot-spot LV [\u00b0C]": 5.7,
+        "Hot-spot HV [\u00b0C]": 5.8,
+        "Mid-spot LV [\u00b0C]": 4.3,
+        "Mid-spot HV [\u00b0C]": 4.2
+      },
+      "top_oil_instant": 4.1,
+      "nominal_reset": 6.275908476765039,
+      "timing_only_reset": 3.781225622421908,
+      "late_refit_reset": 3.784120240694487,
+      "off_reset": 3.781225622421908,
+      "nominal_global": 7.053052680558656
+    },
+    {
+      "elapsed_h": 3,
+      "minute": 6640,
+      "time": "4 days 14:40:00",
+      "measured_medians": {
+        "Clamp press [MPa]": 2.8,
+        "Top oil [\u00b0C]": 4.2,
+        "Ambient [\u00b0C]": 1.5,
+        "Bottom oil [\u00b0C]": 3.8,
+        "Radiator in [\u00b0C]": 5.3,
+        "Radiator out [\u00b0C]": 9.4,
+        "Hot-spot LV [\u00b0C]": 5.6,
+        "Hot-spot HV [\u00b0C]": 5.7,
+        "Mid-spot LV [\u00b0C]": 4.3,
+        "Mid-spot HV [\u00b0C]": 4.1
+      },
+      "top_oil_instant": 4.3,
+      "nominal_reset": 7.139531931918067,
+      "timing_only_reset": 3.7944807597573518,
+      "late_refit_reset": 3.8217425160712395,
+      "off_reset": 3.567619445284956,
+      "nominal_global": 7.844858729074167
+    },
+    {
+      "elapsed_h": 4,
+      "minute": 6700,
+      "time": "4 days 15:40:00",
+      "measured_medians": {
+        "Clamp press [MPa]": 2.7,
+        "Top oil [\u00b0C]": 5.4,
+        "Ambient [\u00b0C]": 1.5,
+        "Bottom oil [\u00b0C]": 3.8,
+        "Radiator in [\u00b0C]": 5.3,
+        "Radiator out [\u00b0C]": 10.3,
+        "Hot-spot LV [\u00b0C]": 5.6,
+        "Hot-spot HV [\u00b0C]": 5.5,
+        "Mid-spot LV [\u00b0C]": 4.4,
+        "Mid-spot HV [\u00b0C]": 4.1
+      },
+      "top_oil_instant": 5.5,
+      "nominal_reset": 7.9195672696852935,
+      "timing_only_reset": 4.883638779108861,
+      "late_refit_reset": 5.043516230336185,
+      "off_reset": 3.3699740352118406,
+      "nominal_global": 8.559713446363988
+    },
+    {
+      "elapsed_h": 6,
+      "minute": 6820,
+      "time": "4 days 17:40:00",
+      "measured_medians": {
+        "Clamp press [MPa]": 2.6,
+        "Top oil [\u00b0C]": 7.7,
+        "Ambient [\u00b0C]": 2.1,
+        "Bottom oil [\u00b0C]": 3.9,
+        "Radiator in [\u00b0C]": 5.4,
+        "Radiator out [\u00b0C]": 12.7,
+        "Hot-spot LV [\u00b0C]": 5.8,
+        "Hot-spot HV [\u00b0C]": 5.3,
+        "Mid-spot LV [\u00b0C]": 4.6,
+        "Mid-spot HV [\u00b0C]": 4.0
+      },
+      "top_oil_instant": 7.7,
+      "nominal_reset": 9.340627175462602,
+      "timing_only_reset": 6.83988406186086,
+      "late_refit_reset": 7.231160824235315,
+      "off_reset": 3.09837121914621,
+      "nominal_global": 9.8679258743604
+    },
+    {
+      "elapsed_h": 12,
+      "minute": 7180,
+      "time": "4 days 23:40:00",
+      "measured_medians": {
+        "Clamp press [MPa]": 2.5,
+        "Top oil [\u00b0C]": 13.2,
+        "Ambient [\u00b0C]": 4.2,
+        "Bottom oil [\u00b0C]": 5.0,
+        "Radiator in [\u00b0C]": 6.3,
+        "Radiator out [\u00b0C]": 17.9,
+        "Hot-spot LV [\u00b0C]": 6.9,
+        "Hot-spot HV [\u00b0C]": 7.3,
+        "Mid-spot LV [\u00b0C]": 5.5,
+        "Mid-spot HV [\u00b0C]": 4.1
+      },
+      "top_oil_instant": 13.2,
+      "nominal_reset": 13.088436177877627,
+      "timing_only_reset": 11.690775609522076,
+      "late_refit_reset": 12.566486404355368,
+      "off_reset": 3.3573952438990324,
+      "nominal_global": 13.383142417469417
+    },
+    {
+      "elapsed_h": 24,
+      "minute": 7900,
+      "time": "5 days 11:40:00",
+      "measured_medians": {
+        "Clamp press [MPa]": 2.5,
+        "Top oil [\u00b0C]": 16.7,
+        "Ambient [\u00b0C]": 4.0,
+        "Bottom oil [\u00b0C]": 6.4,
+        "Radiator in [\u00b0C]": 8.0,
+        "Radiator out [\u00b0C]": 21.2,
+        "Hot-spot LV [\u00b0C]": 8.9,
+        "Hot-spot HV [\u00b0C]": 9.4,
+        "Mid-spot LV [\u00b0C]": 7.3,
+        "Mid-spot HV [\u00b0C]": 6.0
+      },
+      "top_oil_instant": 16.7,
+      "nominal_reset": 16.599095708922317,
+      "timing_only_reset": 16.162512553724998,
+      "late_refit_reset": 17.487553045181798,
+      "off_reset": 3.8283979008077567,
+      "nominal_global": 16.691152237417423
+    }
+  ],
+  "slopes": {
+    "0.5": {
+      "top_oil_measured_C_per_h": -0.18387096774193917,
+      "nominal_reset_C_per_h": 1.1490471196806662,
+      "radiator_out_C_per_h": -0.10161290322581046
+    },
+    "1": {
+      "top_oil_measured_C_per_h": -0.06218931782125641,
+      "nominal_reset_C_per_h": 1.1039703962211158,
+      "radiator_out_C_per_h": 0.0009518773135883997
+    },
+    "2": {
+      "top_oil_measured_C_per_h": -0.01772117599241342,
+      "nominal_reset_C_per_h": 1.0344120588862062,
+      "radiator_out_C_per_h": 0.25618479880775025
+    },
+    "3": {
+      "top_oil_measured_C_per_h": 0.015493898366828341,
+      "nominal_reset_C_per_h": 0.9745763997688682,
+      "radiator_out_C_per_h": 0.5418007406957707
+    },
+    "4": {
+      "top_oil_measured_C_per_h": 0.28024244710400875,
+      "nominal_reset_C_per_h": 0.9224701506930754,
+      "radiator_out_C_per_h": 0.7176965810500322
+    },
+    "6": {
+      "top_oil_measured_C_per_h": 0.6432936075755705,
+      "nominal_reset_C_per_h": 0.8424887691688091,
+      "radiator_out_C_per_h": 0.9103931681486346
+    },
+    "12": {
+      "top_oil_measured_C_per_h": 0.9123595049466493,
+      "nominal_reset_C_per_h": 0.7172178050417801,
+      "radiator_out_C_per_h": 0.9858381902636003
+    }
+  },
+  "limitations": [
+    "Pressure proxy not exact breaker timing; delayed timing is diagnostic, not actual switching.",
+    "No new fit, no new states; late parameters retrieved from prior calibration.",
+    "Reinitialization uses measured O4 state and is a diagnostic, not a forecast.",
+    "O4 interval part of calibration; event-local diagnostics not independent validation.",
+    "15-min trailing medians descriptive, not sensor time constants."
+  ]
+}
