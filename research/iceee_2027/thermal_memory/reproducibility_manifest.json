@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "archive_commit": "e73beff645d9270061656433dd388914715e7af3",
+  "reference_environment": {"python": "3.13.5", "numpy": "2.3.5"},
+  "frozen_experiment": {
+    "tau_h": 10.982527246884603,
+    "ambient_offset_C": 13.480627836303249,
+    "heating_gain_C": 0.4746796002165402,
+    "Iref_A": 22.25875,
+    "cutoff_index": 6014,
+    "window_hours": 24,
+    "training_transitions": 6012,
+    "holdout_transitions": 2576,
+    "windows": 106,
+    "fixed_outputs": 636,
+    "absolute_tolerance_C": 1e-9
+  },
+  "data_sha256": "6aa7384867aace7b697b9e17778decbbdbde280db1fd7983faee08c259b19e51",
+  "historical_inputs_sha256": {
+    "RESEARCH_ARCHIVE_MANIFEST_2026-11-11.json": "a969845ce4abf535b951aa0ecc1a222af7768fef497975844610c307fab10e27",
+    "run_advanced_experiments.py": "ee0cc85369984923c942f34d820e8f5e405a26ac9e19263eccdb3c9032e0d5b6",
+    "RESULTS.json": "997f6a613f858fcdf05cebef0c90acd97b3c2c078064b88c0582c34b6c70b50b",
+    "sintef_load_order_cases.csv": "91c2e3d2faa6302d11e49d01abb6dbe115ae6114e8a311e990abf05ba41bb2f1"
+  },
+  "archive_sha256": {
+    "v1_v2/verify_reproduction.py": "b21ad541f3c079665e32663b04a1dc46be23144170689404221378433b4d8b08",
+    "v1_v2/verification.json": "8036b4f7b24b2112ee9abf6aa7b099757c8b29ed54bbf19fc44d1f489d55d952",
+    "v1_v2/window_comparisons.csv": "199990e671d75301662b3a54ab75695d1f93a917635b13ed36423d8b3c4405c7",
+    "v3/qualify_dependence.py": "af3897c4f988b817b847d90b8f97a5d14324c0bcddf333ff1d528951f37c5c23",
+    "v3/dependence_diagnostics.json": "da3eeb28fc029a4ffde3263a05f71847f5c4640a2418550651dfadf984b1fc09",
+    "v3/acf.csv": "96d0b50df63321cab24e82645131797697bd33c2d9ea642d7867027a495c6f29",
+    "regression_diagnostics/diagnose_frozen.py": "a9f3876801ca1820c732db0e7a3781ddc201ace727545a827bdcbdd187afdc81",
+    "regression_diagnostics/diagnostics.json": "af1e9d696f4ba6cbfa8b89601e91779cfebb4bb9f51089c93f915684e5c48da6",
+    "regression_diagnostics/error_duration.csv": "d60b273811071acdd0cd8e1dcd3dbbb8c562ffc0890ea70f0d2f44aae6330ea1",
+    "regression_diagnostics/error_duration.svg": "19fd3c3aabb6cdd52f83b5759b4df422086adf029966ee601a4c8fe9432da151",
+    "regression_diagnostics/residual_bins.csv": "b9ea67ced6f0dfa14bb759c7fcb4c60e169224e3052de3d770493a88d516b414",
+    "regression_diagnostics/residual_diagnostics.svg": "b96fa1143121d57a83d5d160e40bc53ee2eb3e6147a5908f01adc32ea3b46445"
+  },
+  "limitations": [
+    "Historical manifest digest records the recovered copy; no independent historical anchor exists.",
+    "Original bootstrap draws and complete execution provenance are unavailable; no bootstrap reproduction is authorized by this manifest.",
+    "V1-V2 and V3 legacy scripts include diagnostic refits; execution requires explicit opt-in. V4 and V5 are documentation-only."
+  ]
+}
