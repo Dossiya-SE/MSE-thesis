@@ -1,0 +1,163 @@
+{
+  "sha256": {
+    "energies-2989204-supplementary.csv": "42a07463c62d39f61697bb051fa1b56dce7d25ffe4fe9d5c30ea2997f70daf90",
+    "energies-17-02898-s001.zip": "b7f8d20bd040bb77cac8aa2494a51acbf83be32f45f1990a6767f2978ec9c9c1"
+  },
+  "rows": 15841,
+  "ops": [
+    2187,
+    5039,
+    7940,
+    10828,
+    13666,
+    15189
+  ],
+  "flags": {
+    "zero": 484,
+    "local_deviation_gt1": 18,
+    "union": 502
+  },
+  "train_start": "1 days 12:27:00",
+  "train_end": "9 days 11:45:00",
+  "validation_start": "9 days 12:43:00",
+  "validation_end": "10 days 13:08:00",
+  "validation_initial_C": 0.6,
+  "initial_unusable_minutes": 57,
+  "results": [
+    {
+      "O4_assumed": "4 days 12:00:00",
+      "params": {
+        "tau_h": 10.320776128761652,
+        "core_equilibrium_rise_C": 14.329099358343566,
+        "rated_load_equilibrium_rise_C": 35.4409900978744
+      },
+      "scaled_jac_condition": 5.4553596994385884,
+      "calibration": {
+        "n": 11034,
+        "RMSE": 1.0796116994757694,
+        "MAE": 0.8267473417271061,
+        "bias": 0.08578372458622592
+      },
+      "validation": {
+        "n": 1462,
+        "RMSE": 0.9748061339367335,
+        "MAE": 0.7897112093810811,
+        "bias": -0.7322077139940366
+      },
+      "static_validation": {
+        "n": 1462,
+        "RMSE": 7.666980444419936,
+        "MAE": 5.258706299656793,
+        "bias": 4.883053568779741
+      },
+      "fixed_initial_persistence": {
+        "n": 1462,
+        "RMSE": 16.39478204335068,
+        "MAE": 15.488372093023257,
+        "bias": -15.488372093023257
+      },
+      "O5_24h_counterfactual": {
+        "initial_C": 16.7,
+        "original_terminal_C": 23.772773334259277,
+        "reversed_terminal_C": 24.677412030305035,
+        "original_minus_reversed_C": -0.9046386960457582
+      }
+    },
+    {
+      "O4_assumed": "4 days 15:00:00",
+      "params": {
+        "tau_h": 10.410248283286133,
+        "core_equilibrium_rise_C": 15.995133906917705,
+        "rated_load_equilibrium_rise_C": 24.37969615040776
+      },
+      "scaled_jac_condition": 6.077571985615514,
+      "calibration": {
+        "n": 11034,
+        "RMSE": 0.9631362147922328,
+        "MAE": 0.7712511095703987,
+        "bias": 0.026527111262594476
+      },
+      "validation": {
+        "n": 1462,
+        "RMSE": 0.9943971345730707,
+        "MAE": 0.807373696292228,
+        "bias": -0.6610608975483889
+      },
+      "static_validation": {
+        "n": 1462,
+        "RMSE": 7.7366377937905275,
+        "MAE": 5.247441967700885,
+        "bias": 5.045522195708091
+      },
+      "fixed_initial_persistence": {
+        "n": 1462,
+        "RMSE": 16.39478204335068,
+        "MAE": 15.488372093023257,
+        "bias": -15.488372093023257
+      },
+      "O5_24h_counterfactual": {
+        "initial_C": 16.7,
+        "original_terminal_C": 23.745043496645927,
+        "reversed_terminal_C": 24.361825878805774,
+        "original_minus_reversed_C": -0.6167823821598475
+      }
+    },
+    {
+      "O4_assumed": "4 days 18:00:00",
+      "params": {
+        "tau_h": 10.551009582506609,
+        "core_equilibrium_rise_C": 17.7976391972114,
+        "rated_load_equilibrium_rise_C": 12.572632800396944
+      },
+      "scaled_jac_condition": 6.905621773897459,
+      "calibration": {
+        "n": 11034,
+        "RMSE": 1.1997311119962415,
+        "MAE": 0.9245663756010128,
+        "bias": -0.062383028078718365
+      },
+      "validation": {
+        "n": 1462,
+        "RMSE": 1.0457730928234368,
+        "MAE": 0.8701971735985696,
+        "bias": -0.6014922475735109
+      },
+      "static_validation": {
+        "n": 1462,
+        "RMSE": 7.80970442427582,
+        "MAE": 5.276876169529256,
+        "bias": 5.198220919560641
+      },
+      "fixed_initial_persistence": {
+        "n": 1462,
+        "RMSE": 16.39478204335068,
+        "MAE": 15.488372093023257,
+        "bias": -15.488372093023257
+      },
+      "O5_24h_counterfactual": {
+        "initial_C": 16.7,
+        "original_terminal_C": 23.728350833466077,
+        "reversed_terminal_C": 24.0420147981464,
+        "original_minus_reversed_C": -0.3136639646803232
+      }
+    }
+  ],
+  "observed_comparison": [
+    {
+      "event": 7940,
+      "power_mean_first24_MVA": 15.922430555555556,
+      "ambient_mean_first24_C": 4.7434722222222225,
+      "top_oil_pre_C": 16.7,
+      "top_oil_24h_C": 23.1,
+      "bottom_oil_pre_C": 6.5
+    },
+    {
+      "event": 13666,
+      "power_mean_first24_MVA": 14.536736111111113,
+      "ambient_mean_first24_C": 5.283541666666666,
+      "top_oil_pre_C": 0.0,
+      "top_oil_24h_C": 21.3,
+      "bottom_oil_pre_C": 1.3
+    }
+  ]
+}
