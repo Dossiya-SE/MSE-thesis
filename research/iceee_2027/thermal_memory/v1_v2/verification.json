@@ -1,0 +1,151 @@
+{
+  "hashes": {
+    "Barug2025_sensordata.csv": {
+      "bytes": 873041,
+      "sha256": "6aa7384867aace7b697b9e17778decbbdbde280db1fd7983faee08c259b19e51",
+      "expected_bytes": 873041,
+      "expected_sha256": "6aa7384867aace7b697b9e17778decbbdbde280db1fd7983faee08c259b19e51",
+      "match": true
+    },
+    "run_advanced_experiments.py": {
+      "bytes": 17082,
+      "sha256": "ee0cc85369984923c942f34d820e8f5e405a26ac9e19263eccdb3c9032e0d5b6",
+      "expected_bytes": 17082,
+      "expected_sha256": "ee0cc85369984923c942f34d820e8f5e405a26ac9e19263eccdb3c9032e0d5b6",
+      "match": true
+    },
+    "RESULTS.json": {
+      "bytes": 19777,
+      "sha256": "997f6a613f858fcdf05cebef0c90acd97b3c2c078064b88c0582c34b6c70b50b",
+      "expected_bytes": 19777,
+      "expected_sha256": "997f6a613f858fcdf05cebef0c90acd97b3c2c078064b88c0582c34b6c70b50b",
+      "match": true
+    },
+    "sintef_load_order_cases.csv": {
+      "bytes": 13712,
+      "sha256": "91c2e3d2faa6302d11e49d01abb6dbe115ae6114e8a311e990abf05ba41bb2f1",
+      "expected_bytes": 13712,
+      "expected_sha256": "91c2e3d2faa6302d11e49d01abb6dbe115ae6114e8a311e990abf05ba41bb2f1",
+      "match": true
+    }
+  },
+  "manifest_sha256_observed_unanchored": "a969845ce4abf535b951aa0ecc1a222af7768fef497975844610c307fab10e27",
+  "rows": 8592,
+  "missing_by_column": {
+    "Timestamp": 0,
+    "Voltage [kV]": 0,
+    "Current [A]": 0,
+    "Ambient [degC]": 0,
+    "Top oil [degC]": 0,
+    "Bottom oil [degC]": 0,
+    "Mid-spot HV [degC]": 0,
+    "Mid-spot LV [degC]": 0,
+    "Hot-spot HV [degC]": 3,
+    "Hot-spot LV [degC]": 3,
+    "Clamping force [kN]": 1162,
+    "Clamping pressure [MPa]": 1162
+  },
+  "timestamp_nonhourly_intervals": [
+    {
+      "start": "2024-01-03T23:00:00",
+      "end": "2024-01-10T00:00:00",
+      "seconds": 522000
+    },
+    {
+      "start": "2024-12-16T23:00:00",
+      "end": "2024-12-19T00:00:00",
+      "seconds": 176400
+    }
+  ],
+  "cutoff_index": 6014,
+  "cutoff_timestamp": "2024-09-13T14:00:00",
+  "training_pairs": 6012,
+  "holdout_pairs": 2576,
+  "boundary_pair_excluded": true,
+  "windows": 106,
+  "candidate_windows": 107,
+  "strict_hourly_windows": 106,
+  "excluded_window_starts": [
+    "2024-12-16T14:00:00"
+  ],
+  "first_window": "2024-09-13T14:00:00",
+  "last_window": "2024-12-30T14:00:00",
+  "Iref_A": 22.25875,
+  "archived_parameters_tau_d_g": [
+    10.982527246884603,
+    13.480627836303249,
+    0.4746796002165402
+  ],
+  "OLS_parameters_tau_d_g": [
+    10.98252716872245,
+    13.480627840631364,
+    0.47467959894203826
+  ],
+  "parameter_delta": [
+    -7.816215230604939e-08,
+    4.328114755480783e-09,
+    -1.2745019484228237e-09
+  ],
+  "OLS_rank": 3,
+  "OLS_design_condition": 105.20017126736579,
+  "SSE_archived": 497.58463363544166,
+  "SSE_OLS": 497.5846336354417,
+  "archived_stats": {
+    "median_terminal_C": 0.354858830641648,
+    "max_terminal_C": 0.7425600482871353,
+    "median_peak_C": 0.21825587533521507
+  },
+  "fixed_stats": {
+    "median_terminal_C": 0.3548588306416516,
+    "max_terminal_C": 0.7425600482871388,
+    "median_peak_C": 0.21825587533521507
+  },
+  "OLS_stats": {
+    "median_terminal_C": 0.3548588326270661,
+    "max_terminal_C": 0.7425600523693987,
+    "median_peak_C": 0.21825587607309238
+  },
+  "fixed_errors": {
+    "max_abs_C": 1.0658141036401503e-14,
+    "rmse_C": 3.5555055956783755e-15,
+    "mean_abs_C": 2.5192985363821163e-15,
+    "max_location": [
+      "2024-09-19T14:00:00",
+      "frontloaded_final_C"
+    ],
+    "bit_exact_float_count": 264,
+    "within_1e_9_C": 636,
+    "by_output": {
+      "original_final_C": 1.0658141036401503e-14,
+      "frontloaded_final_C": 1.0658141036401503e-14,
+      "backloaded_final_C": 7.105427357601002e-15,
+      "original_max_C": 1.0658141036401503e-14,
+      "frontloaded_max_C": 7.105427357601002e-15,
+      "backloaded_max_C": 7.105427357601002e-15
+    }
+  },
+  "OLS_errors": {
+    "max_abs_C": 2.066848736603788e-08,
+    "rmse_C": 5.803252962473484e-09,
+    "mean_abs_C": 4.5060785543145536e-09,
+    "max_location": [
+      "2024-11-24T14:00:00",
+      "backloaded_final_C"
+    ],
+    "bit_exact_float_count": 33,
+    "within_1e_9_C": 113,
+    "by_output": {
+      "original_final_C": 2.025717904530211e-08,
+      "frontloaded_final_C": 1.7743605695841325e-08,
+      "backloaded_final_C": 2.066848736603788e-08,
+      "original_max_C": 2.025717904530211e-08,
+      "frontloaded_max_C": 1.7743605695841325e-08,
+      "backloaded_max_C": 2.066848736603788e-08
+    }
+  },
+  "analytical_endpoint_max_error_C": 6.2727600891321345e-15,
+  "max_normalized_squared_exposure_difference": 0.0,
+  "fixed_pass": true,
+  "python": "3.13.5",
+  "numpy": "2.3.5"
+}
